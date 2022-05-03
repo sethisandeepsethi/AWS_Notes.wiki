@@ -49,7 +49,42 @@ There are four AWS support plans available:
 * AWS Personal Health Dashboard - A personalized view of the health of AWS services, and alerts when your resources are impacted.
 
 //To Do - formatting 
+
 https://aws.amazon.com/premiumsupport/plans/
+
+## Consolidated Billing
+* Feature of AWS Organizations
+* One bill for multiple accounts under an organization
+* No extra fee for consolidated billing
+* Combine the usage across all accounts to share volume pricing & Reserved instance discount
+
+## AWS Pricing & Billing Tools
+### AWS Pricing Calculator
+* To estimate cost of your aws architecture solution
+* Site: calculator.aws
+
+### AWS Budgets
+* Set custom usage and reservation budgets
+* Configure alerts when you exceed or forecast to exceed some set thresholds
+
+### AWS Cost Explorer
+* Free tool to view chart of your costs
+* View cost data of past 13 months and forecast for the next 3 months
+* Can  be used to discover patterns of spending for various AWS resources and services
+
+### AWS Cost & Usage report
+* Publish AWS billing report to an Amazon S3 bucket	
+* Report breaks down cost by - hour, day, month, product, resource, tag
+* Can update report upto 3 times a day
+* Uses AWS CUR API
+
+### AWS Price List API
+* Query the prices of AWS service
+* Has 2 components; 
+1. Price List Service API (aka Query API) - query with JSON
+1. AWS Price List API (aka Bulk API) - query with HTML
+* Alerts sent by SNS when prices change - can be used to build custom tool when prices of AWS change
+
 
 
 
