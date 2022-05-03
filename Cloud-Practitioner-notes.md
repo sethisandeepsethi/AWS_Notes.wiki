@@ -36,6 +36,17 @@ Collectively migration tools are called AWS Migration Hub. It consists of follow
 1. **Dedicated host**: Dedicated physical server, Socket/core visibility, pay per host
 1. **Savings Plan**: Consistent amount of compute usage (EC2, Fargate, Lambda) for 1 or 3 yrs
 
+## AWS Support Plans
+There are four AWS support plans available:
+1. **Basic** – billing and account support only (access to forums only).
+1. **Developer** – business hours support via email.
+1. **Business** – 24×7 email, chat, and phone support.
+1. **Enterprise** – 24×7 email, chat, and phone support.
+
+**Basic Support** is included for all AWS customers and includes:
+* Customer Service and Communities - 24x7 access to customer service, documentation, whitepapers, and AWS re:Post.
+* AWS Trusted Advisor - Access to core Trusted Advisor checks and guidance to provision your resources following best practices to increase performance and improve security.
+* AWS Personal Health Dashboard - A personalized view of the health of AWS services, and alerts when your resources are impacted.
 
 
 
