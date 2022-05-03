@@ -22,6 +22,19 @@ Collectively migration tools are called AWS Migration Hub. It consists of follow
 * **Amazon Lex** -  A conversational AI for chatbots that can be used to build conversion interface into any application using voice and text
 * **Amazon Devops Guru** - Cloud operations service for improving application operational performance and availability. 
 
+# AWS PRICING
+## Pricing Fundamentals
+* Pay as you go
+* Save when you reserve
+* Pay less by using more
+
+## Amazon EC2 Pricing Options
+1. **On-Demand**: No discount-no commitments, dev/test, short term, unpredictable workloads
+1. **Reserved**: 1 or 3 yrs commitment, upto 75% discount, predictable workloads
+1. **Spot Instances**: Upto 90% discount for unused AWS capacity, can be terminated any time
+1. **Dedicated Instances**: Pay per Instance
+1. **Dedicated host**: Dedicated physical server, Socket/core visibility, pay per host
+1. **Savings Plan**: Consistent amount of compute usage (EC2, Fargate, Lambda) for 1 or 3 yrs
 
 
 
