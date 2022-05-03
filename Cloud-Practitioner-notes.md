@@ -85,6 +85,27 @@ https://aws.amazon.com/premiumsupport/plans/
 1. AWS Price List API (aka Bulk API) - query with HTML
 * Alerts sent by SNS when prices change - can be used to build custom tool when prices of AWS change
 
+//TODO
+
+***
+
+
+# DNS, ELB & Auto Scaling
+## Amazon Route 53
+* Its AWS Domain Name Service
+* Performs 3 main functions:
+1. * Domain Registration
+1. * Domain Name Service: translates names to IP  addresses
+1. * Health Checking: sends automated requests to applications to perform health checks
+
+**Routing Policies**
+* Simple -  IP addresses associated with domain name
+* Failover - if primary is down, route to secondary
+* Geolocation - route based on geographic location of request 
+* Geoproximity - route to closet region within geo area
+* Latency - use lowest latency route to resources
+* Multivalue answer - returns several IP addresses
+* Weighted -  relative weights e.g. 80%/20%
 
 
 
