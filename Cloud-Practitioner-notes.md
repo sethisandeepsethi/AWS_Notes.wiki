@@ -93,11 +93,95 @@ Consists of:
 * AWS Well-Architected **Lenses**: Deep dive on industry verticals
 * AWS Well-Architected **Center**: provides reference architecture diagrams, vetted architecture solutions, Well-Architected best practices, patterns, icons etc.
 
+## Six Pillars of Well Architected Framework
+//TO DO - Best practices associated with each of these pillars
+1. Operational Excellence
+1. Security
+1. Reliability
+1. Performance Efficiency
+1. Cost Optimization
+1. Sustainability 
+
+# Protecting Secrets
+## Systems Manager Parameter Store
+* Secure, hierarchical storage for configuration data and secrets
+* Can store data such as passwords, database strings, license codes as parameter values
+* Can store values as plaintext or ciphertext
+
+## AWS Secrets Manager
+* Similar to Parameter Store
+* Might be costly as compared to parameter store but provides extra features
+* Allows native and automatic key rotation
+* Central auditing for secrets rotations
+* Fine-grained permission
+
+# Encryption
+## AWS Certificate Manager - (ACM)
+* Create, store and renew SSL/TLS X.509 certificates
+* Supports single domains and multiple domains (using wild cards)
+
+## AWS Key Management Service (KMS)
+* Create and manage symmetric and asymmetric encryption keys
+* Provides 2 types of keys - Customer Managed Keys: created by developer and AWS Managed Keys
+
+## CloudHSM
+* Cloud based hardware security module (HSM)
+* Runs in your VPC
+* Single tenant solution
+
+# Logging &  Auditing
+## Amazon CloudWatch
+* Collects applications and system logs
+* Can set log expiration policy and KMS encryption
+* Unified CloudWatch agents needs to be installed in  
+
+## AWS CloudTrail
+* Logs API activity for auditing
+* By default, management events are logged and retained for 90 days
+* A CloudTrail Trail can log events to S3 for indefinite retention
+
+## VPC Flow Logs
+* Captures info about the IP traffic going to and from network interface in a VPC
+* Logging data is stored using Amazon CloudWatch logs
+* Flow logs can be created at the level of - VPC, Subnet and Network Interface
+
+## Access Logs
+ELB Access Logs: logs info about requests sent to the LB, can optionally be stored in S3
+S3 Access Logs:  logs info about requests made to a bucket in another target bucket. Disabled by default
+
+# Detect & Respond
+## Amazon Detective
+* Analyze, investigate and identify root cause of potential security issues and activities
+* Collects data from various sources like VPC Flow Logs, CloudTrail and GuardDuty
+
+## AWS GuardDuty
+* Threat detection service
+* Detects account compromise, instance compromise, malicious reconnaissance, bucket compromise
+* Continuous monitoring of events across: AWS CloudTRail, VPC Flow logs, DNS logs
+
+## Amazon Macie	
+* Helps to protect sensitive data on S3
+* Enables compliance and preventive security
+* Can identify a variety of data types like Personally Identifiable Information (PII), Protected Health Info (PHI), regulatory documents, API Keys and secret keys
 
 
 
 
 ***
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 # DNS, ELB & Auto Scaling
