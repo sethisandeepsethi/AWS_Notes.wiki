@@ -108,14 +108,20 @@ https://aws.amazon.com/premiumsupport/plans/
 * Weighted -  relative weights e.g. 80%/20%
 
 
+## Ec2 Auto scaling
+* Launches and terminate instances on demand
+* Creates collection of ec2 instances called Auto scaling grove L asg)
+* Responds to ec2 status check and Cloud watch metrics
+* Can scale based on demand on on a schedule
+* Scaling polices date mine how to respond to changer in demand
 
-# Heading  I comes here
+### Scaling policies
+1. **Target tracking** - attempts to keep the grout at or close to the metric
+1. **Simple scaling** - adjust grout size based on a metric
+1. **Step scaling** - adjust group size bared on a metric but adjustments vary based on the size of alarm breach
+1. **Scheduled scaling** - adjust the group size at a specific time
 
-## This is heading 2
-* These are various bullet points
-* writing with Apple Pencil would take some time
-* But can be good in long run
-* Just another writing style
+
 
 
 
