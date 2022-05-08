@@ -85,7 +85,17 @@ https://aws.amazon.com/premiumsupport/plans/
 1. AWS Price List API (aka Bulk API) - query with HTML
 * Alerts sent by SNS when prices change - can be used to build custom tool when prices of AWS change
 
-//TODO
+# AWS Well-Architected Framework
+## AWS Well-Architected
+Consists of:
+* AWS Well-Architected **Guidance**: Documentation
+* AWS Well-Architected **Tool**: Takes input about how we are setting up our environment and it will then provide guidance in terms of best practices for architecture
+* AWS Well-Architected **Lenses**: Deep dive on industry verticals
+* AWS Well-Architected **Center**: provides reference architecture diagrams, vetted architecture solutions, Well-Architected best practices, patterns, icons etc.
+
+
+
+
 
 ***
 
