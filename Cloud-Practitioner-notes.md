@@ -121,6 +121,24 @@ https://aws.amazon.com/premiumsupport/plans/
 1. **Step scaling** - adjust group size bared on a metric but adjustments vary based on the size of alarm breach
 1. **Scheduled scaling** - adjust the group size at a specific time
 
+## Elastic load balancer
+* ELB automatically distributes incoming application traffic across multiple targets like Amazon EC2 instances, containers and IP addresses
+* Can distribute load of application traffic in a single or multiple AZ
+
+### Types of Load balancer
+1. Application load balancer - layer 7 lb routes connections based on the content of request like domain name or path in the URL
+1. Network load balancer - layer 4 lb routes connections based on IP protocol data
+1. Classic load balancer
+1. Gateway load balancer
+
+
+
+
+
+
+
+
+
 
 
 
