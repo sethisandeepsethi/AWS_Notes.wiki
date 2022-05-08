@@ -164,6 +164,37 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Enables compliance and preventive security
 * Can identify a variety of data types like Personally Identifiable Information (PII), Protected Health Info (PHI), regulatory documents, API Keys and secret keys
 
+# Firewalls & DDoS Protection
+## AWS Web Application Firewall (WAF)
+* Firewall especially for web applications
+* Can filter web traffic based on conditions that include IP addresses, HTTP headers & body, and custom URIs
+* Create rules to block common web exploits like SQL Injection , cross-site scripting etc 
+* Can be used in front of Amazon CloudFront, ALB before EC2, API Gateway, AWS AppSync
+
+## AWS Shield
+* Managed DDoS protection service thus minimize app downtime and latency	
+* Standard tier - no cost - integrated with CloudFront
+* Advanced tier - ~3k USD per month
+
+# # Management & Configuration
+## AWS Organizations
+* Allows you to centrally manage multiple AWS accounts into an organization
+* Available in 2 feature set:
+1. * Consolidated Billing - single bill across all aws accounts 
+1. * All features ( including Service Control Policies )
+
+## AWS Control Tower
+* Simplifies the process of creating multi-account environments ( AWS Organizations can help to manage the multi-account environment) 
+* Sets up governance, compliance and security guardrails
+* Integrates with other services to set up the environment like - AWS Organizations, AWS Config, CloudTrail, S3, SNS, CloudFormation, AWS SSO etc
+* Examples of guardrails that Control Tower can set up:
+1. * Disallowing public write access to S3 buckets
+1. * Disallowing access to root user without MFA
+1. * Enable encryption of EBS volumes
+
+
+
+
 
 
 
