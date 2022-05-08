@@ -109,10 +109,15 @@ https://aws.amazon.com/premiumsupport/plans/
 
 
 
+# Heading  I comes here
 
+## This is heading 2
 
+* These are various bullet points
 
+* writing with Apple Pencil would take some time
 
+* But can be good in long run
 
 
 
