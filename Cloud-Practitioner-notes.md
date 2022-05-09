@@ -176,7 +176,7 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Standard tier - no cost - integrated with CloudFront
 * Advanced tier - ~3k USD per month
 
-# # Management & Configuration
+# Management & Configuration
 ## AWS Organizations
 * Allows you to centrally manage multiple AWS accounts into an organization
 * Available in 2 feature set:
@@ -233,17 +233,17 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Weighted -  relative weights e.g. 80%/20%
 
 
-## Ec2 Auto scaling
+## EC2 Auto scaling
 * Launches and terminate instances on demand
-* Creates collection of ec2 instances called Auto scaling grove L asg)
-* Responds to ec2 status check and Cloud watch metrics
+* Creates collection of EC2 instances called Auto Scaling Groups
+* Responds to EC22 status check and CloudWatch metrics
 * Can scale based on demand on on a schedule
-* Scaling polices date mine how to respond to changer in demand
+* Scaling polices determine how to respond to change in demand
 
 ### Scaling policies
-1. **Target tracking** - attempts to keep the grout at or close to the metric
-1. **Simple scaling** - adjust grout size based on a metric
-1. **Step scaling** - adjust group size bared on a metric but adjustments vary based on the size of alarm breach
+1. **Target tracking** - attempts to keep the group at or close to the metric
+1. **Simple scaling** - adjust group size based on a metric
+1. **Step scaling** - adjust group size based on a metric but adjustments vary based on the size of alarm breach
 1. **Scheduled scaling** - adjust the group size at a specific time
 
 ## Elastic load balancer
@@ -251,8 +251,8 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Can distribute load of application traffic in a single or multiple AZ
 
 ### Types of Load balancer
-1. Application load balancer - layer 7 lb routes connections based on the content of request like domain name or path in the URL
-1. Network load balancer - layer 4 lb routes connections based on IP protocol data
+1. Application load balancer - layer 7 LB, routes connections based on the content of request like domain name or path in the URL
+1. Network load balancer - layer 4 LB, routes connections based on IP protocol data
 1. Classic load balancer
 1. Gateway load balancer
 
