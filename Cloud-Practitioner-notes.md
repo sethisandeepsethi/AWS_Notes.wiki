@@ -326,16 +326,17 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * A default VPC is created within the Region selected with a subnet in each AZ
 
 _Common terms:_
-**Subnet**: A segment of VPC’s IP address range where you can place groups of isolated resources
-**Internet Gateway (Egress only Internet gateway)**: The Amazon VPC side of connection to the public Internet
-**Router**: Routers interconnect subnets and direct traffic between internet gateways, virtual private gateways, NAT gateways and subnets
-**VPC EndPoints**: private connection to public AWS service
-**NAT Instance**: Enables internet access for EC2 instances in private subnets (managed by you)
-**NAT Gateway**: Enables internet access for EC2 instances in private subnets (managed by AWS)
-**Virtual Private Gateway**: The Amazon VPC side of a Virtual Private Network - VPN connection
-**Customer Gateway**: Customer side of a VPN connection
-**Security Groups**: Instance level firewall
-**Network ACL**: Subnet level firewall
+
+* **Subnet**: A segment of VPC’s IP address range where you can place groups of isolated resources
+* **Internet Gateway (Egress only Internet gateway)**: The Amazon VPC side of connection to the public Internet
+* **Router**: Routers interconnect subnets and direct traffic between internet gateways, virtual private gateways, NAT gateways and subnets
+* **VPC EndPoints**: private connection to public AWS service
+* **NAT Instance**: Enables internet access for EC2 instances in private subnets (managed by you)
+* **NAT Gateway**: Enables internet access for EC2 instances in private subnets (managed by AWS)
+* **Virtual Private Gateway**: The Amazon VPC side of a Virtual Private Network - VPN connection
+* **Customer Gateway**: Customer side of a VPN connection
+* **Security Groups**: Instance level firewall
+* **Network ACL**: Subnet level firewall
 
 ## Security Groups
 * Firewalls for EC2 instances
