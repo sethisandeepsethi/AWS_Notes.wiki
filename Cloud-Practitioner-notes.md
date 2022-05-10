@@ -256,6 +256,31 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Backup: on-demand backup and restore with Point-in-time recovery down to the second in last 35 days
 * **Global Tables**: Fully managed multi-region, multi-master solution	
 
+## Amazon RedShift
+* Fast fully- managed **data warehouse** used to perform data analysis using SQL and existing BI tools
+* Its a OLAP ( Online Analytics Processing ) relational database
+* Uses EC2 so you must choose instance family/type
+* Always keeps 3 copies of your data
+* Provides continuous / incremental backups
+
+## Amazon ElastiCache
+* Fully managed implementation of **Redis **and **Memcached**
+* ElastiCache is key-value store
+* In memory database offering high performance and low latency
+* Can be put in front of databases such as RDS and DyanamoDB
+* Runs on EC2 so you must choose instance family/type
+* Use cases:
+> 1. _Web session store_: Redis : in load-balanced webservers store session info in Redis so if a server is lost, session info kept saved in Redis for another server to pick it up
+> 1. _Database caching_: Memcached: Use Memcached in front of RDS to cache popular queries
+> 1. _Leaderboards_: Redis: Use Redis for a live leaderboard for million of users
+
+
+
+
+
+
+
+
 
 
 ***
