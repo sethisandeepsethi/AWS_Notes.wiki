@@ -188,9 +188,9 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Sets up governance, compliance and security guardrails
 * Integrates with other services to set up the environment like - AWS Organizations, AWS Config, CloudTrail, S3, SNS, CloudFormation, AWS SSO etc
 * Examples of guardrails that Control Tower can set up:
-1. * Disallowing public write access to S3 buckets
-1. * Disallowing access to root user without MFA
-1. * Enable encryption of EBS volumes
+ * Disallowing public write access to S3 buckets
+ * Disallowing access to root user without MFA
+ * Enable encryption of EBS volumes
 
 
 
