@@ -364,6 +364,51 @@ _Common terms:_
 * Elastic IPs can be moved between instances
 * Elastic IPs are chargeable when not in use
 
+## NAT Instances & Gateways
+* NAT - Network Address Translation
+* Used for accessing internet from private subnets as its EC2 instances have private IP addresses only and private route table does not have entry for the Internet gateway 
+* Deployed in public subnets and have an Elastic IP which is used by Internet gateway and private IP for network within VPC
+* Route tables for private subnets must have entry for NAT gateway or instances for the IP addresses that are outside of the range of VPC CIDR block
+* NAT instances are managed by you are the older way of doing connection
+* NAT gateways are managed by AWS and is newer approach
+* NAT gateways provides elastic scalability upto 45 GBps but NAT instances scale up manually by instance type
+* NAT gateways provides automatic high availability within an AZ but for NAT instance HA is possible by using multiple nats 
+
+## VPC Peering
+* VPC Peering enables routing using private IP addresses among VPCs
+* VPCs can be in different accounts and Regions
+* Each VPC’s CIDR block must not overlap
+* VPC Peering connections are NOT transitive - full mesh required
+
+## AWS Managed VPN
+* Virtual Private Network (VPN) connection between on-premises sites and AWS
+* Uses public internet
+
+## Direct Connect
+* Private connection from on-premise to AWS
+* Avoids the public internet
+* Consistent network
+
+## AWS Outposts
+* Deploys AWS infra on-premises and connect AWS Services
+* Can extend a VPC into the on-premises environment
+* Supports services like EC2, EBS, S3, VPC, ECS/EKS, RDS, EMR
+
+# Application Services
+Serverless services include:
+* Lambda
+* Fargate
+* EventBridge
+* Step Functions
+* SQS
+* SNS
+* API Gateway
+* S3
+* DynamoDB
+
+
+
+
 
 
 ***
