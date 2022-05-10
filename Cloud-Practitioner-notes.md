@@ -223,6 +223,39 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * AWS Basic Support and Developer Support customers can access core security checks and all checks for service quotas
 * AWS Business Support and Enterprise Support customers can access all checks
 
+# Databases & Analytics
+## Amazon Relational Database Service ( RDS )
+* RDS is relational and OLTP type of DB
+* Runs on EC2 instance so you must have to choose and instance type
+* Supports following databases:
+1. * SQL Server
+1. * Oracle
+1. * MySQL Server
+1. * PostgreSQL
+1. * MariaDB
+1. * Aurora
+* If you want to use other DBs then u cannot use RDS. You have to install it on EC2
+* Scales up by increasing instance size (compute and storage)
+* Scales out for read/queries only - Read replicas can be used for read heavy workloads
+* Disaster recovery with Multi-AZ option
+
+## Amazon Aurora
+* AWS proprietary database in RDS family
+* A distributed, fault tolerant, self healing storage system that auto-scales upto 64 TB per database instance 
+* Compatible with MySQL and PostgreSQL
+* 5 times faster than MySQL
+* 3 times faster than PostgreSQL
+
+## Amazon DynamoDB
+* Fully managed, highly available, serverless NoSQL DB service
+* Key-value store and document store
+* Fully serverless service
+* Push button scaling i.e. you can scale the application without any downtime
+* Consists of Tables, Items (row of a table) and Attributes (values)
+* **DynamoDB Accelerator (DAX)** : Fully managed in-memory cache for DynamoDB that increases performance (microsecond latency)
+* Backup: on-demand backup and restore with Point-in-time recovery down to the second in last 35 days
+* **Global Tables**: Fully managed multi-region, multi-master solution	
+
 
 
 ***
