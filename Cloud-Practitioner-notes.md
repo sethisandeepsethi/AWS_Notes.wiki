@@ -258,7 +258,7 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 
 
 # AWS storage Services
-## Elastic Block store ((EBS))
+## Elastic Block store (EBS)
 * Used by EC2 instances 
 * You can add multiple volumes to an instance
 * Typically you can not attach multiple volumes to a single instance - possible by EBS multi-attach
@@ -270,8 +270,12 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Extra non-boot volumes are not deleted on termination by default
 
 
-
-
+### EBS Snapshots
+* Snapshots are taken to capture a point-in-time state of an instance
+* Snapshots are stored in S3 and are incremental copies of previous snapshot i.e. Only the delta is updated
+* You can create an EBS volume in another Az from a snapshot
+* A snapshot can also be used to create an EBS backed AMI
+* Amazon Data Lifecycle Manager (DLM) automates the creation, retention and deletion of EBS snapshots and AMI
 
 
 
