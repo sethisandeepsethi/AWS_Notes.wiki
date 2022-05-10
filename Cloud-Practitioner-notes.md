@@ -406,7 +406,10 @@ Serverless services include:
 * S3
 * DynamoDB
 
-
+| Service  | What it does | Use case |
+| --------  | ------------------- | --------------------- |
+| Simple Queue Service | Messaging queue, store and forward pattern      | Building distributed decoupled application | 
+| Simple Notification Service| Send notifications | Send email notification when CloudWatch alarm is triggered        | 
 
 
 
