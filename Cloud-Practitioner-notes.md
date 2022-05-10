@@ -257,6 +257,24 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 1. Gateway load balancer
 
 
+# AWS storage Services
+## Elastic Block store ((EBS))
+* Used by EC2 instances 
+* You can add multiple volumes to an instance
+* Typically you can not attach multiple volumes to a single instance - possible by EBS multi-attach
+* CBS volumes are replicated within an az
+* Ec2 instances must be in the same az as the EBS volumes
+* EBS volume data persists independently of the life of the instance
+* EBS volumes need not to be attached to an instance
+* Root EBS volumes are deleted on termination by default
+* Extra non-boot volumes are not deleted on termination by default
+
+
+
+
+
+
+
 
 
 
