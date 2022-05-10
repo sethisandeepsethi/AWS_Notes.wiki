@@ -311,8 +311,57 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Supports applications running on EC2, ECS, Lambda, Elastic Beanstalk
 * Need to integrate X-Ray SDK with your application and install the X-Ray agent
 
+# Networking
+## Virtual Private Cloud - VPC
+* A VPC is a logically isolated portion of AWS Cloud within a region
+* A VPC cannot span across different regions
+* A VPC can have one or more AZ. Each AZ has at least one Subnet which might be public or private
+* Each VPC has a set of IP address space known as CIDR blocks. And each component within the VPC has a unique IP address that falls into the CIDR block
+* A Router is component within VPC that is responsible to route network traffic via routing table
+* If the destination IP address falls within CIDR block range then Router routes the traffic within VPC across AZ or Subnets
+* For all other IP addresses Router routes the network traffic to Internet Gateway 
+* Internet Gateway is attached to the VPC and is used to connect to the internet 
+* When you create a VPC, you must specify a range of IPv4 addresses in the form of a Classless Inter - Domain Routing (CIDR) block
+* By default you can create upto 5 VPC per region
+* A default VPC is created within the Region selected with a subnet in each AZ
 
+_Common terms:_
+**Subnet**: A segment of VPC’s IP address range where you can place groups of isolated resources
+**Internet Gateway (Egress only Internet gateway)**: The Amazon VPC side of connection to the public Internet
+**Router**: Routers interconnect subnets and direct traffic between internet gateways, virtual private gateways, NAT gateways and subnets
+**VPC EndPoints**: private connection to public AWS service
+**NAT Instance**: Enables internet access for EC2 instances in private subnets (managed by you)
+**NAT Gateway**: Enables internet access for EC2 instances in private subnets (managed by AWS)
+**Virtual Private Gateway**: The Amazon VPC side of a Virtual Private Network - VPN connection
+**Customer Gateway**: Customer side of a VPN connection
+**Security Groups**: Instance level firewall
+**Network ACL**: Subnet level firewall
 
+## Security Groups
+* Firewalls for EC2 instances
+* Operates at Instance level
+* Supports allow rules only
+* Stateful
+* Evaluates all rules
+* Applies to an instance only if associated to a group
+
+## NACL - Network Access Control List
+* Firewall at the Subnet level
+* Operates at the Subnet level
+* Supports allow and deny rules
+* Stateless
+* Processes rules in order
+* Automatically applies to all Instances in the subnet it is associated with
+
+## IP Addresses
+* Public IP is dynamic and is lost when instance is stopped
+* Public IPs cannot move between instances
+* Private IPs are attached to all instances
+* Private IPs are retained when instance is stopped
+* Elastic IPs are static public addresses
+* Elastic IPs are retained when an instance is stopped
+* Elastic IPs can be moved between instances
+* Elastic IPs are chargeable when not in use
 
 
 
