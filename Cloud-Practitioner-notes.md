@@ -264,7 +264,7 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Provides continuous / incremental backups
 
 ## Amazon ElastiCache
-* Fully managed implementation of **Redis **and **Memcached**
+* Fully managed implementation of **Redis** and **Memcached**
 * ElastiCache is key-value store
 * In memory database offering high performance and low latency
 * Can be put in front of databases such as RDS and DyanamoDB
@@ -275,8 +275,41 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 > 1. _Leaderboards_: Redis: Use Redis for a live leaderboard for million of users
 
 
+# Deployment & Automation
+## Amazon CloudFront
+* CloudFront is a content delivery network CDN that allows you to store (cache) your content at the “edge locations”
+* Reduces latency for global users
+* Can be used for data, videos, applications and APIs
+* Also provides protection against DDoS attack
 
+## AWS Global Accelerator
+* Uses AWS global network and edge locations (like CloudFront)
+* CF improves performance for cacheable content
+* GA improves performance for a wide range of applications over TCP and UDP
+* GA proxies connection to application in one or more AWS region
+* Provides failover between regions
 
+## AWS CloudFormation
+* Uses YAML or JSON template to describe end state of the infrastructure we are either provisioning or changing.
+* Deploys infrastructure using code
+* Can be used to deploy almost any AWS service	
+* Creates a Stack based on template
+* Can easily rollback or delete the entire stack
+
+## Elastic Beanstalk
+* Platform as a Service - PaaS solution for web application
+* Managed all the underlying infrastructure like VPC, subnets, LBs, AutoScaling, Database etc
+* Developer need to focus only on the coding
+* Deploys web apps based on Java, .Net, php, node.js, python, ruby, go and docker 
+* EB behind the scenes uses CloudFormation
+
+## Developer Tools - Code*
+//TODO
+
+## AWS X-Ray
+* X-Ray helps developers to analyze and debug production, distributed applications especially those built using microservices architecture
+* Supports applications running on EC2, ECS, Lambda, Elastic Beanstalk
+* Need to integrate X-Ray SDK with your application and install the X-Ray agent
 
 
 
