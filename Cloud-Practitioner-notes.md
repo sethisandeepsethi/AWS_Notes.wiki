@@ -277,6 +277,11 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * A snapshot can also be used to create an EBS backed AMI
 * Amazon Data Lifecycle Manager (DLM) automates the creation, retention and deletion of EBS snapshots and AMI
 
+### EBS vs Instance Store volumes
+* Instance Store volumes are physically attached to the host hence are quite fast
+* EBS volumes are attached over the network
+* Instance Stores are ephemeral - data gets lost when the instances are terminated
+
 
 
 
