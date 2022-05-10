@@ -188,13 +188,40 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Sets up governance, compliance and security guardrails
 * Integrates with other services to set up the environment like - AWS Organizations, AWS Config, CloudTrail, S3, SNS, CloudFormation, AWS SSO etc
 * Examples of guardrails that Control Tower can set up:
- * Disallowing public write access to S3 buckets
- * Disallowing access to root user without MFA
- * Enable encryption of EBS volumes
+1. * Disallowing public write access to S3 buckets
+1. * Disallowing access to root user without MFA
+1. * Enable encryption of EBS volumes
 
+## AWS Systems Manager
+* Manages many AWS resources like EC2, S3, RDS etc
+* Components:
+1. * Automation
+1. * Run Command
+1. * Inventory
+1. * Patch Manager
+1. * Sessions Manager
+1. * Parameter Store
 
+## AWS Service Catalog
+* Enables users to quickly deploy only the approved IT  services they need
+* The IT services can include machine images, servers, softwares, databases and multi-tier application architecture 
+* Uses CloudFormation templates behind the scene
 
+## AWS Config
+* A service that can be used to audit AWS resources by validating if resources are configured in a certain way or not
+* AWS Config can record info into S3 bucket
+* Can sent changes in Config as SNS alerts or CloudWatch events
 
+## AWS Trusted Advisor
+* Trusted Advisor analyze your AWS environment based on certain checks and recommend actions to follow best practices
+* Provides advise after performing checks on following categories: 
+1. * Cost optimization
+1. * Performance 
+1. * Security
+1. * Fault tolerance
+1. * Service quotas 
+* AWS Basic Support and Developer Support customers can access core security checks and all checks for service quotas
+* AWS Business Support and Enterprise Support customers can access all checks
 
 
 
