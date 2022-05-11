@@ -410,25 +410,9 @@ Serverless services include:
 | --------  | ------------------- | --------------------- |
 | Simple Queue Service | Messaging queue, store and forward pattern      | Building distributed decoupled application | 
 | Simple Notification Service| Send notifications | Send email notification when CloudWatch alarm is triggered        | 
-
-
-
-
-***
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+| Step Functions | out-of-the-box coordination of AWS service components with visual workflow | Order Processing Workflow |
+| Simple Workflow Service | Need to support external processes or specialized execution logic | Human-enabled workflows, AWS recommends Step Functions over SWS |
+| Amazon MQ | Message broker service for Apache MQ and RabbitMQ | Need a MQ that support industry standards or migrate queues to AWS |
 
 
 # DNS, ELB & Auto Scaling
