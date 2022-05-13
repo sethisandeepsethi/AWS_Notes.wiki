@@ -496,6 +496,14 @@ Serverless services include:
 
 # Amazon Simple Storage Service (S3)
 * Object based storage
+* Uses HTTP protocol
+* a bucket is a container for objects
+* Following URL patterns are used to access buckets
+> http://bucket.s3.region.amazonaws.com
+> http://s3.region.amazonaws.com/bucket
+* An object consists of:
+
+
 
 
 
