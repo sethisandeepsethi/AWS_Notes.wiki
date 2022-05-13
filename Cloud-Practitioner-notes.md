@@ -521,6 +521,17 @@ Serverless services include:
 | Static Web Hosting | Static website hosting |
 | Versioning andReplication | Retain object versions and replicate them within & across AWS Regions |
 
+## S3 Storage Classes
+* There are following 6 storage classes in S3
+1. Standard -
+1. Intelligent Tiering - Moves data among storage classes automatically 
+1. Standard-IA - Infrequent Access, retrieval fee
+1. One Zone IA - Infrequent Access, only in one AZ, retrieval fee
+1. Glacier - 
+1. Glacier Deep Archive - 
+ 
+
+
 
 
 
