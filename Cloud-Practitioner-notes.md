@@ -527,11 +527,9 @@ Serverless services include:
 1. Intelligent Tiering - Moves data among storage classes automatically 
 1. Standard-IA - Infrequent Access, retrieval fee
 1. One Zone IA - Infrequent Access, only in one AZ, retrieval fee
-1. Glacier - 
-1. Glacier Deep Archive - 
- 
-
-
+1. Glacier 
+1. Glacier Deep Archive
+* The storage class is set at the Object level i.e.  while adding objects into a bucket 
 
 
 
