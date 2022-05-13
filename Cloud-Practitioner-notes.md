@@ -497,10 +497,13 @@ Serverless services include:
 # Amazon Simple Storage Service (S3)
 * Object based storage
 * Uses HTTP protocol
-* a bucket is a container for objects
+* A bucket is a container for objects (files)
+* Files can be between 0 bytes to 5 TB
 * Following URL patterns are used to access buckets
 > * http://bucket.s3.region.amazonaws.com
 > * http://s3.region.amazonaws.com/bucket
+* Since S3 follows URL pattern which is a universal namespace so bucket names must be unique globally
+* However buckets are created within a REGION
 * An object consists of:
 > * Key (name of objects)
 > * Version ID
@@ -509,6 +512,13 @@ Serverless services include:
 > * Subresources
 > * Access Control Information
 
+## S3 - Additional Features
+| S3 Capability | What is does |
+|Transfer Acceleration | Speed up data uploads using CloudFront in reverse |
+| Requester Pays | The requester rather than the bucket owner pays for requests and data transfer |
+| Events | Trigger notification  to SNS, SQS, or Lambda when certain events happens |
+| Static Web Hosting | Static website hosting |
+| Versioning andReplication | Retain object versions and replicate them within & across AWS Regions |
 
 
 
