@@ -492,7 +492,7 @@ Serverless services include:
 * You  can also connect EFS to on - premise data center using VPN or direct connect
 
 ## Amazon Simple Storage Service (S3)
-* Please refer to next section
+* _Please refer to next section_
 
 # Amazon Simple Storage Service (S3)
 * Object based storage
