@@ -514,7 +514,8 @@ Serverless services include:
 
 ## S3 - Additional Features
 | S3 Capability | What is does |
-|Transfer Acceleration | Speed up data uploads using CloudFront in reverse |
+|--------------|----------------|
+| Transfer Acceleration | Speed up data uploads using CloudFront in reverse |
 | Requester Pays | The requester rather than the bucket owner pays for requests and data transfer |
 | Events | Trigger notification  to SNS, SQS, or Lambda when certain events happens |
 | Static Web Hosting | Static website hosting |
