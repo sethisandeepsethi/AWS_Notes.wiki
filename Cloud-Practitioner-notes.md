@@ -502,6 +502,12 @@ Serverless services include:
 > * http://bucket.s3.region.amazonaws.com
 > * http://s3.region.amazonaws.com/bucket
 * An object consists of:
+> * Key (name of objects)
+> * Version ID
+> * Value (actual data)
+> * Metadata
+> * Subresources
+> * Access Control Information
 
 
 
