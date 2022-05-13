@@ -491,6 +491,12 @@ Serverless services include:
 * You can also connect from another VPC using peering 
 * You  can also connect EFS to on - premise data center using VPN or direct connect
 
+## Amazon Simple Storage Service (S3)
+* Please refer to next section
+
+# Amazon Simple Storage Service (S3)
+* Object based storage
+
 
 
 
