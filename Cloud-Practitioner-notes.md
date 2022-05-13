@@ -499,8 +499,8 @@ Serverless services include:
 * Uses HTTP protocol
 * a bucket is a container for objects
 * Following URL patterns are used to access buckets
-> http://bucket.s3.region.amazonaws.com
-> http://s3.region.amazonaws.com/bucket
+> * http://bucket.s3.region.amazonaws.com
+> * http://s3.region.amazonaws.com/bucket
 * An object consists of:
 
 
