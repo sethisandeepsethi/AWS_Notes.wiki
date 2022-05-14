@@ -519,7 +519,10 @@ Serverless services include:
 | Requester Pays | The requester rather than the bucket owner pays for requests and data transfer |
 | Events | Trigger notification  to SNS, SQS, or Lambda when certain events happens |
 | Static Web Hosting | Static website hosting |
-| Versioning andReplication | Retain object versions and replicate them within & across AWS Regions |
+| Versioning | Retain object versions |
+| Replication (requires Versioning) | Replicate Objects within AWS Region (SRR) or across AWS Regions (CRR-Cross Region Replication)|
+| Lifecycle Rules | Move objects across |
+ 
 
 ## S3 Storage Classes
 * There are following 6 storage classes in S3
