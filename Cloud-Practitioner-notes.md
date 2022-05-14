@@ -519,9 +519,9 @@ Serverless services include:
 | Requester Pays | The requester rather than the bucket owner pays for requests and data transfer |
 | Events | Trigger notification  to SNS, SQS, or Lambda when certain events happens |
 | Static Web Hosting | Static website hosting |
-| Versioning | Retain object versions |
-| Replication (requires Versioning) | Replicate Objects within AWS Region (SRR) or across AWS Regions (CRR-Cross Region Replication)|
-| Lifecycle Rules | Move objects across |
+| Versioning | Retain object versions. Deleted objects are represented with _Delete Markers_ |
+| Replication (requires Versioning in source and destination bucket) | Replicate Objects within AWS Region (SRR) or across AWS Regions (CRR-Cross Region Replication)|
+| Lifecycle Rules | Different rules like -  Transition current or previous versions of objects between storage classes, Expire current version of objects, permanently delete previous versions of objects |
  
 
 ## S3 Storage Classes
