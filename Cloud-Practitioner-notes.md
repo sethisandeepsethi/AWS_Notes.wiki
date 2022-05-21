@@ -15,8 +15,8 @@
 > * act as a firewall 
 > * contains only **ALLOW** rules
 * EC2 Instance Connect:
-> Connects to an EC2 instance within your browser
-> Works out-of-box only with Amazon Linux 2
+> * Connects to an EC2 instance within your browser
+> * Works out-of-box only with Amazon Linux 2
 
 
 # AWS Migration and Transfer Services
