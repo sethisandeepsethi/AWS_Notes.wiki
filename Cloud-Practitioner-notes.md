@@ -1,3 +1,24 @@
+# IAM
+* Identity & Access Management
+* Has Users and Groups
+* Policy is assigned to them
+* Policy contains permissions in the form of JSON
+* IAM Roles
+* IAM security Tools:
+> * **IAM Credentials Report** : List of users and theirs credentials status in an AWS account
+> * **IAM Access Advisor** : Shows permissions granted to an user and when those permissions were last accessed
+* Access Keys: Used to access AWS using CLI or SDK
+
+# EC2
+* Elastic Cloud Compute
+* Security Groups:
+> * act as a firewall 
+> * contains only **ALLOW** rules
+* EC2 Instance Connect:
+> Connects to an EC2 instance within your browser
+> Works out-of-box only with Amazon Linux 2
+
+
 # AWS Migration and Transfer Services
 ## AWS Migration Hub
 Transfer happens via VPN  or AWS Direct Connect
