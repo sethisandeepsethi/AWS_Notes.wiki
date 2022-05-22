@@ -472,6 +472,7 @@ Serverless services include:
 ## Elastic load balancer
 * ELB automatically distributes incoming application traffic across multiple targets like Amazon EC2 instances, containers and IP addresses
 * Can distribute load of application traffic in a single or multiple AZ
+* ELB cannot distribute connections across regions, only availability zones. To direct traffic across regions use Amazon Route 53
 
 ### Types of Load balancer
 1. Application load balancer - layer 7 LB, routes connections based on the content of request like domain name or path in the URL
