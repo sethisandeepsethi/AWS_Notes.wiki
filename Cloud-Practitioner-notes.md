@@ -517,6 +517,9 @@ Serverless services include:
 ## Amazon Simple Storage Service (S3)
 * _Please refer to next section_
 
+# AWS Storage Gateway
+* AWS Storage Gateway is a hybrid cloud storage service that gives you on-premises access to virtually unlimited cloud storage
+
 # Amazon Simple Storage Service (S3)
 * Object based storage
 * Uses HTTP protocol
