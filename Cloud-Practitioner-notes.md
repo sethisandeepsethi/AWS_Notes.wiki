@@ -18,6 +18,8 @@
 > * Connects to an EC2 instance within your browser
 > * Works out-of-box only with Amazon Linux 2
 
+## LightSail
+* Amazon LightSail is great for users who do not have deep AWS technical expertise as it make it very easy to provision compute services
 
 # AWS Migration and Transfer Services
 ## AWS Migration Hub
