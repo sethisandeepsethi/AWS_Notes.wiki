@@ -462,6 +462,7 @@ Serverless services include:
 * Responds to EC22 status check and CloudWatch metrics
 * Can scale based on demand on on a schedule
 * Scaling polices determine how to respond to change in demand
+* A launch configuration is the template used by Amazon EC2 Auto Scaling to create new EC2 instances and includes parameters such as instance family, instance type, AMI, key pair and security groups
 
 ### Scaling policies
 1. **Target tracking** - attempts to keep the group at or close to the metric
