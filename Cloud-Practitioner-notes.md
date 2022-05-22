@@ -506,8 +506,8 @@ Serverless services include:
 * Instance Stores are ephemeral - data gets lost when the instances are terminated
 
 
-## Amazon Elastic File System
-* Uses NFS (Network File System  protocol
+## Amazon Elastic File System (EFS)
+* Uses NFS (Network File System) protocol
 * Can simultaneously connect with thousand of instances
 * Only available for Linux instances
 * You can connect many instances to EFS from multiple AZ within a VPC
