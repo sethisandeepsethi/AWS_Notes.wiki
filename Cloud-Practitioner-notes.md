@@ -246,6 +246,15 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * AWS Basic Support and Developer Support customers can access core security checks and all checks for service quotas
 * AWS Business Support and Enterprise Support customers can access all checks
 
+## AWS Personal Health Dashboard
+* Provides alerts and remediation guidance when AWS is experiencing events that may impact you
+* Gives personalized view of performance and availability of AWS services that you are using
+* Provides notifications to help you plan for scheduled activities  
+
+## Service Health Dashboard                                                                                                                                                                                                 
+* Shows current status of AWD services
+* Not personalized 
+
 # Databases & Analytics
 ## Amazon Relational Database Service ( RDS )
 * RDS is relational and OLTP type of DB
