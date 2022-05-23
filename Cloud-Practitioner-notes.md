@@ -306,6 +306,15 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 > 1. _Database caching_: Memcached: Use Memcached in front of RDS to cache popular queries
 > 1. _Leaderboards_: Redis: Use Redis for a live leaderboard for million of users
 
+## Amazon EMR
+* Amazon Elastic MapReduce
+* It is a managed cluster platform that simplifies running big data frameworks like Apache Hadoop and Apache Spark on AWS
+* Used to process data for analytic purposes and business intelligence workloads
+
+## Amazon Athena
+* An interactive query service to analyze data in S3 using SQL
+* Serverless
+* You pay only for the queries that you run
 
 # Deployment & Automation
 ## Amazon CloudFront
