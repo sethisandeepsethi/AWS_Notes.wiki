@@ -482,10 +482,22 @@ Serverless services include:
 * Scaling polices determine how to respond to change in demand
 * A launch configuration is the template used by Amazon EC2 Auto Scaling to create new EC2 instances and includes parameters such as instance family, instance type, AMI, key pair and security groups
 
-## Scaling policies
-1. **Target tracking** - attempts to keep the group at or close to the metric
-1. **Simple scaling** - adjust group size based on a metric
-1. **Step scaling** - adjust group size based on a metric but adjustments vary based on the size of alarm breach
+## ASG
+* Auto Scaling Group
+* ASG has following templates:
+> * Launch Template ( AMI, EC2 type, EBS Volume, SG, EC2 user data, SSH Key pair )
+> * Min size / Max size / Desired capacity 
+> * Network / Subnet info
+> * LB info
+> * Scaling Policies
+
+## Predictive Scaling Policy
+* ML based load forecasting and scale ahead
+
+## Dynamic Scaling Policy
+1. **Target tracking** - A metric is selected, CloudWatch alarm in created automatically. Attempts to keep the group at or close to the metric
+1. **Simple scaling** - Scaling based on one or more CloudWatch alarm, adjust group size based on a metric
+1. **Step scaling** - Scaling based on one or more CloudWatch alarm, adjust group size based on a metric but adjustments vary based on the size of alarm breach
 1. **Scheduled scaling** - adjust the group size at a specific time
 
 # Elastic load balancer
