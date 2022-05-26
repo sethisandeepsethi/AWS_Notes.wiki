@@ -505,26 +505,33 @@ Serverless services include:
 ## Elastic Block store (EBS)
 * Used by EC2 instances 
 * You can add multiple volumes to an instance
-* Typically you can not attach multiple volumes to a single instance - possible by EBS multi-attach
-* CBS volumes are replicated within an az
-* Ec2 instances must be in the same az as the EBS volumes
+* Typically one EBS volume can be mounted to only one instance at a time - possible by EBS multi-attach
+* EBS volumes are replicated within an AZ
+* EC2 instances must be in the same AZ as the EBS volumes
 * EBS volume data persists independently of the life of the instance
 * EBS volumes need not to be attached to an instance
 * Root EBS volumes are deleted on termination by default
 * Extra non-boot volumes are not deleted on termination by default
+* EBS Volume Types:
+> * gp2 / gp3 - General purpose SSD
+> * io1 / io2 - High Performance SSD
+> * st1 - Low cost HDD volume for frequently accessed throughput intensive workload
+> * sc1 - Low cost HDD volume for less frequent workload
+* Only gp2 / gp3 and io1 / io2 can be boot volume
 
 
 ### EBS Snapshots
 * Snapshots are taken to capture a point-in-time state of an instance
 * Snapshots are stored in S3 and are incremental copies of previous snapshot i.e. Only the delta is updated
-* You can create an EBS volume in another Az from a snapshot
+* You can create an EBS volume in another AZ from a snapshot
 * A snapshot can also be used to create an EBS backed AMI
 * Amazon Data Lifecycle Manager (DLM) automates the creation, retention and deletion of EBS snapshots and AMI
 
-### EBS vs Instance Store volumes
+### EC2 Instance Store volumes
 * Instance Store volumes are physically attached to the host hence are quite fast
 * EBS volumes are attached over the network
 * Instance Stores are ephemeral - data gets lost when the instances are terminated
+* Good for buffer / cache / temp data
 
 
 ## Amazon Elastic File System (EFS)
@@ -533,7 +540,8 @@ Serverless services include:
 * Only available for Linux instances
 * You can connect many instances to EFS from multiple AZ within a VPC
 * You can also connect from another VPC using peering 
-* You  can also connect EFS to on - premise data center using VPN or direct connect
+* You can also connect EFS to on - premise data center using VPN or direct connect
+* Expansive ( 3 x gp2 ) , pay per use
 
 ## Amazon Simple Storage Service (S3)
 * _Please refer to next section_
