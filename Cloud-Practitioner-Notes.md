@@ -267,13 +267,29 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 1. * MariaDB
 1. * Aurora
 * If you want to use other DBs then u cannot use RDS. You have to install it on EC2
+* Cannot SSH into RDS instances
 * Scales up by increasing instance size (compute and storage)
 * Scales out for read/queries only - Read replicas can be used for read heavy workloads
 * Disaster recovery with Multi-AZ option
 
+### Read Replicas
+* Are for read scalability
+* Up to 5 read replicas per DB
+* Within AZ, Cross AZ, Cross Region
+* Used only for SELECT statements
+
+### RDS Multi - AZ
+* Used for disaster recovery
+* Has SYNC replication
+* Not to be used for scaling
+* No manual intervention required
+
+
 ## Amazon Aurora
 * AWS proprietary database in RDS family
 * A distributed, fault tolerant, self healing storage system that auto-scales upto 64 TB per database instance 
+* Can have 15 replicas
+* Supports cross-region replication
 * Compatible with MySQL and PostgreSQL
 * 5 times faster than MySQL
 * 3 times faster than PostgreSQL
@@ -299,8 +315,19 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Fully managed implementation of **Redis** and **Memcached**
 * ElastiCache is key-value store
 * In memory database offering high performance and low latency
+* Used to reduce the READ workload
 * Can be put in front of databases such as RDS and DyanamoDB
 * Runs on EC2 so you must choose instance family/type
+
+| REDIS | MEMCACHED |
+|-- | --
+Multi AZ | Multinode with sharding
+Read replicas | No replication or HA
+Has data persistenace | No persistence
+Backup and restore | No backup and restore
+  | Multi-threaded architecture
+
+
 * Use cases:
 > 1. _Web session store_: Redis : in load-balanced webservers store session info in Redis so if a server is lost, session info kept saved in Redis for another server to pick it up
 > 1. _Database caching_: Memcached: Use Memcached in front of RDS to cache popular queries
