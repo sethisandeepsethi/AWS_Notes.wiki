@@ -320,12 +320,12 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Runs on EC2 so you must choose instance family/type
 
 | REDIS | MEMCACHED |
-|-- | --
-Multi AZ | Multinode with sharding
-Read replicas | No replication or HA
-Has data persistenace | No persistence
-Backup and restore | No backup and restore
-  | Multi-threaded architecture
+|------ | ----------- |
+| Multi AZ | Multinode with sharding |
+| Read replicas | No replication or HA |
+| Has data persistence | No persistence |
+| Backup and restore | No backup and restore |
+|  | Multi-threaded architecture |
 
 
 * Use cases:
