@@ -327,11 +327,16 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 | Backup and restore | No backup and restore |
 |  | Multi-threaded architecture |
 
-
 * Use cases:
 > 1. _Web session store_: Redis : in load-balanced webservers store session info in Redis so if a server is lost, session info kept saved in Redis for another server to pick it up
 > 1. _Database caching_: Memcached: Use Memcached in front of RDS to cache popular queries
 > 1. _Leaderboards_: Redis: Use Redis for a live leaderboard for million of users
+
+### Lazy Loading / Cache- Aside
+* Only requested data is cached
+
+### Write Through
+* Add or update cache whenever data is updated
 
 ## Amazon EMR
 * Amazon Elastic MapReduce
@@ -490,6 +495,13 @@ Serverless services include:
 1. * Domain Registration
 1. * Domain Name Service: translates names to IP  addresses
 1. * Health Checking: sends automated requests to applications to perform health checks
+
+* Major type of records supported by Route 53
+> * A 		-	Address records
+> * AAAA		-	IPv6 Address records
+> * CNAME	-	Canonical Name records
+> * Alias		-	Route 53 specific record
+
 
 ## Routing Policies
 * Simple -  IP addresses associated with domain name
