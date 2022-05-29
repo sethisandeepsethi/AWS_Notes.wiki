@@ -238,7 +238,7 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 ## AWS Trusted Advisor
 * Trusted Advisor analyze your AWS environment based on certain checks and recommend actions to follow best practices
 * Provides advise after performing checks on following categories: 
-1. * Cost optimization
+1. * Cost optimization - “low utilization Amazon EC2 instances” check
 1. * Performance 
 1. * Security
 1. * Fault tolerance
