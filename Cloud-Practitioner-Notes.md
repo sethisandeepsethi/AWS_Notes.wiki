@@ -120,10 +120,10 @@ Consists of:
 
 ## Six Pillars of Well Architected Framework
 //TO DO - Best practices associated with each of these pillars
-1. Operational Excellence
-1. Security
-1. Reliability
-1. Performance Efficiency
+1. Operational Excellence - _Use CloudFormation to deploy infrastructure_
+1. Security - _Attach a WebACL to a CloudFront distribution_
+1. Reliability - _Amazon RDS Multi-AZ deployment_
+1. Performance Efficiency - _Amazon EBS provisioned IOPS volume_
 1. Cost Optimization
 1. Sustainability 
 
