@@ -3,6 +3,7 @@
 * Has Users and Groups
 * Policy is assigned to them
 * Policy contains permissions in the form of JSON
+
 * IAM Roles
 * IAM security Tools:
 > * **IAM Credentials Report** : List of users and theirs credentials status in an AWS account
