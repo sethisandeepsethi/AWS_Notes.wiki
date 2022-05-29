@@ -94,6 +94,8 @@ https://aws.amazon.com/premiumsupport/plans/
 * Free tool to view chart of your costs
 * View cost data of past 13 months and forecast for the next 3 months
 * Can  be used to discover patterns of spending for various AWS resources and services
+* It CANNOT check resource utilization. For that we can use AWS Trusted Adviser.
+
 
 ### AWS Cost & Usage report
 * Publish AWS billing report to an Amazon S3 bucket	
