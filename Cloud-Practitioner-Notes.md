@@ -81,6 +81,7 @@ https://aws.amazon.com/premiumsupport/plans/
 * One bill for multiple accounts under an organization
 * No extra fee for consolidated billing
 * Combine the usage across all accounts to share volume pricing & Reserved instance discount
+* Automatically terminate AWS resources if budget thresholds are exceeded
 
 ## AWS Pricing & Billing Tools
 ### AWS Pricing Calculator
@@ -271,7 +272,7 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 1. * Aurora
 * If you want to use other DBs then u cannot use RDS. You have to install it on EC2
 * Cannot SSH into RDS instances
-* Scales up by increasing instance size (compute and storage)
+* Scales up by increasing instance size (compute and storage) -  You cannot adjust CPU and RAM dynamically, you must change the instance type and reboot the database instance.
 * Scales out for read/queries only - Read replicas can be used for read heavy workloads
 * Disaster recovery with Multi-AZ option
 
