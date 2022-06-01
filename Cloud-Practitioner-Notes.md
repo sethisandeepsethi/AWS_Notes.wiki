@@ -486,7 +486,7 @@ _Common terms:_
 
 # Application Services
 Serverless services include:
-* Lambda
+* Lambda - Lambda charges are dependent on the amount of time it takes to run the code and the number of requests for your Lambda functions.
 * Fargate
 * EventBridge
 * Step Functions
