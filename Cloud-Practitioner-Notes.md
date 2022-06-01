@@ -1,3 +1,13 @@
+# Cloud Computing
+## Six Advantages of Cloud Computing
+1. Trade fixed expense for variable expense 
+1. Benefit from massive economies of scale 
+1. Stop guessing capacity
+1. Increase speed and agility
+1. Stop spending money running and maintaining data centers
+1. Go global in minutes 
+
+
 # IAM
 * Identity & Access Management
 * Has Users and Groups
