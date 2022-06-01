@@ -191,6 +191,9 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Analyze, investigate and identify root cause of potential security issues and activities
 * Collects data from various sources like VPC Flow Logs, CloudTrail and GuardDuty
 
+## Amazon Inspector
+* Monitors network accessibility of your EC2 instances and the security state of your applications that run on those instances.
+
 ## AWS GuardDuty
 * Threat detection service
 * Detects account compromise, instance compromise, malicious reconnaissance, bucket compromise
