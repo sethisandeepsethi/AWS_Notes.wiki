@@ -139,6 +139,14 @@ Consists of:
 1. Cost Optimization
 1. Sustainability 
 
+Design Principles of Six Pillars of Well Architected Framework
+| Pillar | Design Principles |
+| Operational Excellence| * Perform operations as code * Make frequent, small, reversible changes |
+|||
+|||
+|||
+|||
+
 # Protecting Secrets
 ## Systems Manager Parameter Store
 * Secure, hierarchical storage for configuration data and secrets
