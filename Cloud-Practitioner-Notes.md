@@ -143,7 +143,7 @@ Consists of:
 | Pillar | Design Principles |
 | ------ | ----------------- |
 | Operational Excellence | 1. Perform operations as code <br> 2. Make frequent, small, reversible changes <br> 3. Refine operations procedures frequently <br> 4. Anticipate failure<br>5. Learn from all operational failures  |
-|||
+| Security | Implement a strong identity foundation<br>Enable traceability<br>Apply security at all layers<br>Automate security best practices<br>Protect data in transit and at rest<br>Keep people away from data<br>Prepare for security events |
 |||
 |||
 |||
