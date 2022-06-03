@@ -243,7 +243,9 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 1. * Enable encryption of EBS volumes
 
 ## AWS Systems Manager
+* Use AWS Systems Manager to organize, monitor, and automate management tasks on your AWS resources
 * Manages many AWS resources like EC2, S3, RDS etc
+* _Usecase _- to automate database patching (DB deployed in EC2) according to a schedule.
 * Components:
 1. * Automation
 1. * Run Command
