@@ -266,10 +266,10 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 
 ## AWS Trusted Advisor
 * Trusted Advisor analyze your AWS environment based on certain checks and recommend actions to follow best practices
-* Provides advise after performing checks on following categories: 
-1. * Cost optimization - “low utilization Amazon EC2 instances” check
-1. * Performance 
-1. * Security
+* Provides advise after performing checks on following categories:(Category Name / Example checks ) 
+1. * Cost optimization - low utilization Amazon EC2 instances, Unassociated Elastic IP Addresses
+1. * Performance - High Utilization Amazon EC2 Instances, Large Number of Rules in an EC2 Security Group
+1. * Security - Security Groups – Unrestricted Access, MFA on Root Account
 1. * Fault tolerance
 1. * Service quotas 
 * AWS Basic Support and Developer Support customers can access core security checks and all checks for service quotas
