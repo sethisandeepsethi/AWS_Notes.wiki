@@ -139,11 +139,10 @@ Consists of:
 1. Cost Optimization
 1. Sustainability 
 
-Design Principles of Six Pillars of Well Architected Framework
+## Design Principles of Six Pillars of Well Architected Framework
 | Pillar | Design Principles |
 | ------ | ----------------- |
-| Operational Excellence | * Perform operations as code 
-||* Make frequent, small, reversible changes |
+| Operational Excellence | * Perform operations as code <br> * Make frequent, small, reversible changes |
 |||
 |||
 |||
