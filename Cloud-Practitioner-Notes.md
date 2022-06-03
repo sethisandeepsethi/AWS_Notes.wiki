@@ -144,9 +144,10 @@ Consists of:
 | ------ | ----------------- |
 | Operational Excellence | Perform operations as code<br>Make frequent, small, reversible changes<br>Refine operations procedures frequently<br>Anticipate failure<br>Learn from all operational failures |
 | Security | Implement a strong identity foundation<br>Enable traceability<br>Apply security at all layers<br>Automate security best practices<br>Protect data in transit and at rest<br>Keep people away from data<br>Prepare for security events |
-|||
-|||
-|||
+| Reliability| Automatically recover from failure<br>Test recovery procedures<br>Scale horizontally to increase aggregate workload availability<br>Stop guessing capacity<br>Manage change in automation |
+| Performance Efficiency | Democratize advanced technologies<br>Go global in minutes<br>Use serverless architectures<br>Experiment more often<br>Consider mechanical sympathy |
+| Cost Optimization | Implement cloud financial management<br>Adopt a consumption model<br>Measure overall efficiency<br>Stop spending money on undifferentiated heavy lifting<br>Analyze and attribute expenditure |
+| Sustainability | Understand your impact<br>Establish sustainability goals<br>Maximize utilization<br>Anticipate and adopt new, more efficient hardware and software offerings<br>Use managed services<br>Reduce the downstream impact of your cloud workloads |
 
 # Protecting Secrets
 ## Systems Manager Parameter Store
