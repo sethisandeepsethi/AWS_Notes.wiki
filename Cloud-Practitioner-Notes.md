@@ -270,8 +270,8 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 1. * Cost optimization - low utilization Amazon EC2 instances, Unassociated Elastic IP Addresses
 1. * Performance - High Utilization Amazon EC2 Instances, Large Number of Rules in an EC2 Security Group
 1. * Security - Security Groups – Unrestricted Access, MFA on Root Account
-1. * Fault tolerance
-1. * Service quotas 
+1. * Fault tolerance - Amazon RDS Multi-AZ, Load Balancer Optimization i.e. running equal no of instances across multiple AZs in a Region
+1. * Service quotas - Checks for usage that is more than 80% for any service
 * AWS Basic Support and Developer Support customers can access core security checks and all checks for service quotas
 * AWS Business Support and Enterprise Support customers can access all checks
 
