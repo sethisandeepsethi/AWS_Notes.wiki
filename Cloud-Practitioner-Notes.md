@@ -193,8 +193,11 @@ Consists of:
 * Flow logs can be created at the level of - VPC, Subnet and Network Interface
 
 ## Access Logs
-ELB Access Logs: logs info about requests sent to the LB, can optionally be stored in S3
-S3 Access Logs:  logs info about requests made to a bucket in another target bucket. Disabled by default
+* ELB Access Logs: logs info about requests sent to the LB, can optionally be stored in S3
+* S3 Access Logs:  logs info about requests made to a bucket in another target bucket. Disabled by default
+
+## AWS Artifact 
+* Service that allows you to download AWS security and compliance documents such as ISO certifications and SOC reports.
 
 # Detect & Respond
 ## Amazon Detective
