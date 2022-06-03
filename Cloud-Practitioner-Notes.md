@@ -142,7 +142,7 @@ Consists of:
 ## Design Principles of Six Pillars of Well Architected Framework
 | Pillar | Design Principles |
 | ------ | ----------------- |
-| Operational Excellence | * Perform operations as code <br> * Make frequent, small, reversible changes <br> Refine operations procedures frequently <br>Anticipate failure<br>Learn from all operational failures  |
+| Operational Excellence | 1. Perform operations as code <br> 2. Make frequent, small, reversible changes <br> 3. Refine operations procedures frequently <br> 4. Anticipate failure<br>5. Learn from all operational failures  |
 |||
 |||
 |||
