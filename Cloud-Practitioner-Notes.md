@@ -300,6 +300,7 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Scales up by increasing instance size (compute and storage) -  You cannot adjust CPU and RAM dynamically, you must change the instance type and reboot the database instance.
 * Scales out for read/queries only - Read replicas can be used for read heavy workloads
 * Disaster recovery with Multi-AZ option
+* Amazon RDS does not enable encryption by default. Encryption is an option, but the user must select it.
 
 ### Read Replicas
 * Are for read scalability
@@ -339,6 +340,7 @@ S3 Access Logs:  logs info about requests made to a bucket in another target buc
 * Uses EC2 so you must choose instance family/type
 * Always keeps 3 copies of your data
 * Provides continuous / incremental backups
+* Amazon Redshift does not enable encryption by default. Encryption is an option, but the user must select it.
 
 ## Amazon ElastiCache
 * Fully managed implementation of **Redis** and **Memcached**
@@ -658,6 +660,10 @@ Serverless services include:
 * You can also connect from another VPC using peering 
 * You can also connect EFS to on - premise data center using VPN or direct connect
 * Expansive ( 3 x gp2 ) , pay per use
+* Does not enable encryption by default. 
+* EFS supports two forms of encryption for file systems: encryption of _data in transit_ and encryption of _data at rest_. 
+* You can enable encryption of data at rest when you create an Amazon EFS file system. 
+* You can enable encryption of data in transit when you mount the file system.
 
 ## Amazon Simple Storage Service (S3)
 * _Please refer to next section_
@@ -704,7 +710,7 @@ Serverless services include:
 1. Glacier 
 1. Glacier Deep Archive
 * The storage class is set at the Object level i.e.  while adding objects into a bucket 
-
+* S3 Glacier enables encryption by default.
 
 
 
