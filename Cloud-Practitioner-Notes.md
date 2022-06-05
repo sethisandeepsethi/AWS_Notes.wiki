@@ -675,7 +675,7 @@ Serverless services include:
 ## Amazon Simple Storage Service (S3)
 * _Please refer to next section_
 
-# AWS Storage Gateway
+## AWS Storage Gateway
 * a hybrid cloud storage service
 * connects your existing on-premises environments with the AWS Cloud
 * gives you on-premises access to virtually unlimited cloud storage
