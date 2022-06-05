@@ -382,6 +382,10 @@ Consists of:
 * Serverless
 * You pay only for the queries that you run
 
+## AWS Glue 
+* Fully managed extract, transform, and load (ETL) service 
+* that makes it easy for customers to prepare and load their data for analytics.
+
 # Deployment & Automation
 ## Amazon CloudFront
 * CloudFront is a content delivery network CDN that allows you to store (cache) your content at the “edge locations”
@@ -672,7 +676,9 @@ Serverless services include:
 * _Please refer to next section_
 
 # AWS Storage Gateway
-* AWS Storage Gateway is a hybrid cloud storage service that gives you on-premises access to virtually unlimited cloud storage
+* a hybrid cloud storage service
+* connects your existing on-premises environments with the AWS Cloud
+* gives you on-premises access to virtually unlimited cloud storage
 
 # Amazon Simple Storage Service (S3)
 * Object based storage
