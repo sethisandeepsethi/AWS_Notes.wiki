@@ -87,8 +87,8 @@ There are four AWS support plans available:
 https://aws.amazon.com/premiumsupport/plans/
 | Feature | Developer | Business | Enterprise On-Ramp | Enterprise |
 |---------|---------|---------|---------|---------|
-||||||
-||||||
+|| Recommended if you are experimenting or testing in AWS | Minimum recommended tier if you have production workloads in AWS | Recommended if you have production and/or business critical workloads in AWS.| Recommended if you have business and/or mission critical workloads in AWS. |
+| AWS Trusted Advisor Best Practice Check | Service Quota and basic Security checks | Full set of checks | Full set of checks | Full set of checks |
 ||||||
 
 ## Consolidated Billing
