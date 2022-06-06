@@ -56,7 +56,7 @@ Collectively migration tools are called AWS Migration Hub. It consists of follow
 * **Amazon Lex** -  A conversational AI for chatbots that can be used to build conversion interface into any application using voice and text
 * **Amazon Devops Guru** - Cloud operations service for improving application operational performance and availability. 
 
-# AWS PRICING
+# AWS Pricing
 ## Pricing Fundamentals
 * Pay as you go
 * Save when you reserve
@@ -85,6 +85,11 @@ There are four AWS support plans available:
 //To Do - formatting 
 
 https://aws.amazon.com/premiumsupport/plans/
+| Feature | Developer | Business | Enterprise On-Ramp | Enterprise |
+|---------|---------|---------|---------|---------|
+||||||
+||||||
+||||||
 
 ## Consolidated Billing
 * Feature of AWS Organizations
