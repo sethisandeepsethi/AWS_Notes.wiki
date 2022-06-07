@@ -461,17 +461,24 @@ _Common terms:_
 * Firewalls for EC2 instances
 * Operates at Instance level
 * Supports allow rules only
-* Stateful
+* Stateful -  For example, if you send a request from an instance, its response is allowed to the instance regardless of the inbound security group rules. Responses to allowed inbound traffic are allowed to leave the instance, regardless of the outbound rules.
+* When you first create a security group, it has no inbound rules. Therefore, no inbound traffic is allowed by default
+* When you first create a security group, it has an outbound rule that allows all outbound traffic from the resource. You can remove the rule and add outbound rules that allow specific outbound traffic only
 * Evaluates all rules
 * Applies to an instance only if associated to a group
 
 ## NACL - Network Access Control List
+* Optional layer of security for your VPC 
 * Firewall at the Subnet level
 * Operates at the Subnet level
 * Supports allow and deny rules
-* Stateless
+* A network ACL has separate inbound and outbound rules, and each rule can either allow or deny traffic
+* Each VPC comes with a default NACL that allows all inbound and outbound traffic
+* If we create a custom NACL then by default it denies all inbound and outbound traffic until rules are added
+* You can associate a network ACL with multiple subnets. However, a subnet can be associated with only one network ACL at a time 
+* Stateless - responses to allowed inbound traffic are subject to the rules for outbound traffic (and vice versa).
 * Processes rules in order
-* Automatically applies to all Instances in the subnet it is associated with
+* Automatically applies to all Instances in the subnet it is associated with (therefore, it provides an additional layer of defense if the security group rules are too permissive)
 
 ## IP Addresses
 * Public IP is dynamic and is lost when instance is stopped
