@@ -82,7 +82,6 @@ There are four AWS support plans available:
 * AWS Trusted Advisor - Access to core Trusted Advisor checks and guidance to provision your resources following best practices to increase performance and improve security.
 * AWS Personal Health Dashboard - A personalized view of the health of AWS services, and alerts when your resources are impacted.
 
-//To Do - formatting 
 
 https://aws.amazon.com/premiumsupport/plans/
 | Feature | Developer | Business | Enterprise On-Ramp | Enterprise |
