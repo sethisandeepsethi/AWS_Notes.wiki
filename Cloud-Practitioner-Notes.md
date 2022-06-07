@@ -89,7 +89,10 @@ https://aws.amazon.com/premiumsupport/plans/
 |---------|---------|---------|---------|---------|
 || Recommended if you are experimenting or testing in AWS | Minimum recommended tier if you have production workloads in AWS | Recommended if you have production and/or business critical workloads in AWS.| Recommended if you have business and/or mission critical workloads in AWS. |
 | AWS Trusted Advisor Best Practice Check | Service Quota and basic Security checks | Full set of checks | Full set of checks | Full set of checks |
-||||||
+| Technical Support | Business hours email access to Cloud Support  Associates | 24x7 phone, email, and chat access to Cloud Support Engineers | 24x7 phone, email, and chat access to Cloud Support Engineers | 24x7 phone, email, and chat access to Cloud Support Engineers |
+| Third-Party Software Support || Interoperability and configuration guidance and troubleshooting | Interoperability and configuration guidance and troubleshooting | Interoperability and configuration guidance and troubleshooting |
+| Technical Account Management |||A pool of Technical Account Managers | Designated Technical Account Manager (TAM) |
+| Account Assistance ||| Concierge Support Team | Concierge Support Team |
 
 ## Consolidated Billing
 * Feature of AWS Organizations
