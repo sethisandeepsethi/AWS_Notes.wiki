@@ -498,7 +498,10 @@ _Common terms:_
 * NAT instances are managed by you are the older way of doing connection
 * NAT gateways are managed by AWS and is newer approach
 * NAT gateways provides elastic scalability upto 45 GBps but NAT instances scale up manually by instance type
-* NAT gateways provides automatic high availability within an AZ but for NAT instance HA is possible by using multiple nats 
+* NAT gateways provides automatic high availability within an AZ but for NAT instance HA is possible by using scripting for multiple NAT Instances 
+* You cannot associate security groups with NAT gateways. You can associate them with the resources behind the NAT gateway to control inbound and outbound traffic.
+* You can associate your NAT instance and the resources behind your NAT instance to control inbound and outbound traffic.
+* Only NAT Instances can be used as bastion server.
 
 ## VPC Peering
 * VPC Peering enables routing using private IP addresses among VPCs
