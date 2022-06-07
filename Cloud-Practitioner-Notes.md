@@ -48,7 +48,8 @@ Collectively migration tools are called AWS Migration Hub. It consists of follow
 
 # AWS Machine Learning Services
 * **AWS Rekognition** - Identify objects, people, text, scenes and activities in images and videos
-* **Amazon Transcribe** - Add speech (including recorded) to text capabilities to application
+* **Amazon Transcribe** - Add speech to text (including recorded) capabilities to application
+* **Amazon Polly** - turns text into lifelike speech thereby allowing you to create applications that talk.
 * **Amazon Translate** - Neural machine translation service that can localize some content like websites. Amazon Translate does not provide automatic translation of third-party website interfaces.
 * **Amazon Textract** - Automatically extract printed text, handwriting and data from any document like PDFs, images, forms, table etc
 * **Amazon SageMaker** - Helps data scientists and developers to prepare, build, train and deploy high quality ML models
