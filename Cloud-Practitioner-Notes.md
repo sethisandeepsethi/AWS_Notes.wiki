@@ -91,6 +91,7 @@ https://aws.amazon.com/premiumsupport/plans/
 | AWS Trusted Advisor Best Practice Check | Service Quota and basic Security checks | Full set of checks | Full set of checks | Full set of checks |
 | Technical Support | Business hours email access to Cloud Support  Associates | 24x7 phone, email, and chat access to Cloud Support Engineers | 24x7 phone, email, and chat access to Cloud Support Engineers | 24x7 phone, email, and chat access to Cloud Support Engineers |
 | Third-Party Software Support || Interoperability and configuration guidance and troubleshooting | Interoperability and configuration guidance and troubleshooting | Interoperability and configuration guidance and troubleshooting |
+| Infrastructure Event Management (support during the preparation and execution of planned events, such as shopping holidays, product launches, and migrations)|| for additional fee | one per year | included |
 | Technical Account Management |||A pool of Technical Account Managers | Designated Technical Account Manager (TAM) |
 | Account Assistance ||| Concierge Support Team | Concierge Support Team |
 
