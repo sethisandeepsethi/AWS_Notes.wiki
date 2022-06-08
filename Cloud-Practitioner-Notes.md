@@ -324,7 +324,7 @@ Consists of:
 * Used for disaster recovery
 * Has SYNC replication
 * Not to be used for scaling
-* No manual intervention required
+* No manual intervention required in case infra failure in one AZ since the DB instance Endpoint remains same so application can resume DB operations
 
 
 ## Amazon Aurora
