@@ -117,7 +117,6 @@ https://aws.amazon.com/premiumsupport/plans/
 * Can  be used to discover patterns of spending for various AWS resources and services
 * It CANNOT check resource utilization. For that we can use AWS Trusted Adviser.
 
-
 ### AWS Cost & Usage report
 * Publish AWS billing report to an Amazon S3 bucket	
 * Report breaks down cost by - hour, day, month, product, resource, tag
@@ -130,6 +129,13 @@ https://aws.amazon.com/premiumsupport/plans/
 1. Price List Service API (aka Query API) - query with JSON
 1. AWS Price List API (aka Bulk API) - query with HTML
 * Alerts sent by SNS when prices change - can be used to build custom tool when prices of AWS change
+
+### AWS Credit
+* Note that it is not a tool 
+* Credits are applied in the following order:
+> Soonest expiring <br>
+> Least number of applicable products <br>
+> Oldest credit <br>
 
 # AWS Well-Architected Framework
 ## AWS Well-Architected
