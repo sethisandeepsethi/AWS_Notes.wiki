@@ -218,7 +218,8 @@ Consists of:
 * S3 Access Logs:  logs info about requests made to a bucket in another target bucket. Disabled by default
 
 ## AWS Artifact 
-* Service that allows you to download AWS security and compliance documents such as ISO certifications and SOC reports.
+* It is not a service, it's a no-cost, self-service portal for on-demand access to AWS’ compliance reports.
+* Allows you to download AWS security and compliance documents such as ISO certifications and SOC reports.
 
 # Detect & Respond
 ## Amazon Detective
