@@ -111,6 +111,12 @@ https://aws.amazon.com/premiumsupport/plans/
 * Set custom usage and reservation budgets
 * Configure alerts when you exceed or forecast to exceed some set thresholds
 
+### AWS Compute Optimizer
+* Recommends optimal AWS resources for your workloads to reduce costs and improve performance
+* Uses machine learning to analyze historical utilization metrics
+* Helps you choose optimal configurations for EC2 instances, EBS volumes and Lambda functions, based on your utilization data.
+* Delivers all recommendations regardless of the cost implications.
+
 ### AWS Cost Explorer
 * Free tool to view chart of your costs
 * View cost data of past 13 months and forecast for the next 3 months
