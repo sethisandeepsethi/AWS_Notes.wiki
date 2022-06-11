@@ -254,12 +254,12 @@ Consists of:
 * Standard tier - no cost - integrated with CloudFront
 * Advanced tier - ~3k USD per month
 ### AWS Shield Standard
-* defends against most common, frequently occurring network and transport layer DDoS attacks
-* helps protect all AWS customers at no charge
-* you get better protection if you are using Amazon CloudFront and Amazon Route 53
+* Defends against most common, frequently occurring network (layer 3) and transport layer (layer 4) DDoS attacks
+* Helps protect all AWS customers at no charge
+* You get better protection if you are using Amazon CloudFront and Amazon Route 53
 ### AWS Shield Advanced
-* includes intelligent DDoS attack detection and mitigation for network layer (layer 3), transport layer (layer 4) and application layer (layer 7) attacks.
-* provides expanded DDoS attack protection for web applications running on the following resources: Amazon Elastic Compute Cloud, Elastic Load Balancing (ELB), Amazon CloudFront, Amazon Route 53, AWS Global Accelerator.
+* Includes intelligent DDoS attack detection and mitigation for network layer (layer 3), transport layer (layer 4) and application layer (layer 7) attacks.
+* Provides expanded DDoS attack protection for web applications running on the following resources: Amazon Elastic Compute Cloud, Elastic Load Balancing (ELB), Amazon CloudFront, Amazon Route 53, AWS Global Accelerator.
 
 # Management & Configuration
 ## AWS Organizations
