@@ -450,7 +450,7 @@ Consists of:
 //TODO
 
 ## AWS X-Ray
-* X-Ray helps developers to analyze and debug production, distributed applications especially those built using microservices architecture
+* X-Ray helps developers to analyze and _debug _ serverless and distributed applications especially those built using microservices architecture
 * Supports applications running on EC2, ECS, Lambda, Elastic Beanstalk
 * Need to integrate X-Ray SDK with your application and install the X-Ray agent
 
