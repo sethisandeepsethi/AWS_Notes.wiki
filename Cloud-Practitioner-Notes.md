@@ -244,13 +244,19 @@ Consists of:
 * Can filter web traffic based on conditions that include IP addresses, HTTP headers & body, and custom URIs
 * Create rules to block common web exploits like SQL Injection , cross-site scripting etc 
 * Can be used in front of Amazon CloudFront, ALB before EC2, API Gateway, AWS AppSync
+* AWS WAF charges based on the number of web access control lists (web ACLs) that you create, the number of rules that you add per web ACL, and the number of web requests that you receive
 
 ## AWS Shield
 * Managed DDoS protection service thus minimize app downtime and latency	
 * Standard tier - no cost - integrated with CloudFront
 * Advanced tier - ~3k USD per month
-* AWS Shield Advanced includes intelligent DDoS attack detection and mitigation for network layer (layer 3), transport layer (layer 4) and application layer (layer 7) attacks.
-* AWS Shield Advanced provides expanded DDoS attack protection for web applications running on the following resources: Amazon Elastic Compute Cloud, Elastic Load Balancing (ELB), Amazon CloudFront, Amazon Route 53, AWS Global Accelerator.
+### AWS Shield Standard
+* defends against most common, frequently occurring network and transport layer DDoS attacks
+* helps protect all AWS customers at no charge
+* you get better protection if you are using Amazon CloudFront and Amazon Route 53
+### AWS Shield Advanced
+* includes intelligent DDoS attack detection and mitigation for network layer (layer 3), transport layer (layer 4) and application layer (layer 7) attacks.
+* provides expanded DDoS attack protection for web applications running on the following resources: Amazon Elastic Compute Cloud, Elastic Load Balancing (ELB), Amazon CloudFront, Amazon Route 53, AWS Global Accelerator.
 
 # Management & Configuration
 ## AWS Organizations
