@@ -242,6 +242,8 @@ Consists of:
 # Firewalls & DDoS Protection
 ## AWS Web Application Firewall (WAF)
 * Firewall especially for web applications
+* Offers protection from common web exploits at layer 7 (Application layer)
+* Lets you monitor the HTTP and HTTPS requests that are forwarded to an Amazon API Gateway API, Amazon CloudFront or an Application Load Balancer
 * Can filter web traffic based on conditions that include IP addresses, HTTP headers & body, and custom URIs
 * Create rules to block common web exploits like SQL Injection , cross-site scripting etc 
 * Can be used in front of Amazon CloudFront, ALB before EC2, API Gateway, AWS AppSync
