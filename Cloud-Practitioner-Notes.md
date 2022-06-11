@@ -207,6 +207,7 @@ Consists of:
 * Logs API activity for auditing
 * By default, management events are logged and retained for 90 days
 * A CloudTrail Trail can log events to S3 for indefinite retention
+* By default, the log files delivered by CloudTrail to your S3 bucket are encrypted using server-side encryption with Amazon S3–managed encryption keys (SSE-S3).
 
 ## VPC Flow Logs
 * Captures info about the IP traffic going to and from network interface in a VPC
