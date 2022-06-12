@@ -423,17 +423,23 @@ Consists of:
 
 # Deployment & Automation
 ## Amazon CloudFront
-* CloudFront is a content delivery network CDN that allows you to store (cache) your content at the “edge locations”
+* CloudFront is a Content Delivery Network (CDN) that allows you to store (cache) your content at the “edge locations”
 * Reduces latency for global users
 * Can be used for data, videos, applications and APIs
 * Also provides protection against DDoS attack
 
 ## AWS Global Accelerator
 * Uses AWS global network and edge locations (like CloudFront)
-* CF improves performance for cacheable content
-* GA improves performance for a wide range of applications over TCP and UDP
+* It provides you with static Anycast IP addresses.
+* This enables traffic to ingress onto the AWS global network as close to your users as possible.
+* CloudFront uses Edge Locations to cache content while Global Accelerator uses Edge Locations to find an optimal pathway to the nearest regional endpoint.
+* CF improves performance for cacheable content for HTTP/S while GA improves performance for a wide range of applications over TCP and UDP
 * GA proxies connection to application in one or more AWS region
 * Provides failover between regions
+* CloudFront is not capable of providing static Anycast IP addresses.
+
+**NOTE:** _Amazon ElastiCache_ cannot route user traffic to the optimal endpoint. ElastiCache is primarily used to improve web applications' performance by retrieving information from a fast, managed, in-memory system.
+_Amazon Route 53_ also doesn't use a static Anycast IP address to minimize the latency for end-users. It is mainly used to translate specific domain names into their corresponding IP addresses.
 
 ## AWS CloudFormation
 * Uses YAML or JSON template to describe end state of the infrastructure we are either provisioning or changing.
