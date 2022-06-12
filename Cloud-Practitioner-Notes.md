@@ -427,6 +427,13 @@ Consists of:
 * Reduces latency for global users
 * Can be used for data, videos, applications and APIs
 * Also provides protection against DDoS attack
+* _Usecases_:
+> * Static asset caching
+> * Live & on-demand video streaming
+> * Security - integrates seamlessly with AWS Shield for Layer 3/4 DDoS mitigation and AWS WAF for Layer 7 protection.
+> * Customizable content delivery with Lambda@Edge 
+> * Dynamic content & API acceleration - secure and accelerate your WebSocket traffic as well as API calls.
+> * Software distribution
 
 ## AWS Global Accelerator
 * Uses AWS global network and edge locations (like CloudFront)
