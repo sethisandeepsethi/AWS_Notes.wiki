@@ -301,6 +301,8 @@ Consists of:
 * Can sent changes in Config as SNS alerts or CloudWatch events
 
 ## AWS Trusted Advisor
+* Provides best practice recommendations 
+* You can't receive technical assistance from this service
 * Trusted Advisor analyze your AWS environment based on certain checks and recommend actions to follow best practices
 * Provides advise after performing checks on following categories:(Category Name / Example checks ) 
 1. * Cost optimization - low utilization Amazon EC2 instances, Unassociated Elastic IP Addresses
