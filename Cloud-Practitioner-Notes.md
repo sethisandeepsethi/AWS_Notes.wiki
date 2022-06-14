@@ -37,7 +37,7 @@
 * A regional service means that a resource is only applicable to one specific region at a time. 
 * A regional service may or may not have the ability to replicate the same resource to another region. 
 * A Zonal service can only exist in one Availability Zone.
-* Services that are considered as **global** services are **IAM**, **STS**, **Route 53**, **CloudFront ** and **WAF**. 
+* Services that are considered as **global** services are **IAM**, **STS**, **Route 53**, **CloudFront** and **WAF**. 
 * For Zonal services, the examples are EC2 Instance and EBS Volumes where they are tied to the Availability Zone where they were launched. 
 * Note that although EBS Volumes are considered as a zonal service, the EBS snapshots are considered as a regional since it is not tied to a specific Availability Zone. 
 * The rest of the services are regional in scope.
