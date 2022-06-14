@@ -124,9 +124,12 @@ https://aws.amazon.com/premiumsupport/plans/
 * It CANNOT check resource utilization. For that we can use AWS Trusted Adviser.
 
 ### AWS Cost & Usage report
-* Publish AWS billing report to an Amazon S3 bucket	
+* Lists AWS usage for each service category used by an account and its IAM users
+* Track your Amazon EC2 Reserved Instance (RI) usage
 * Report breaks down cost by - hour, day, month, product, resource, tag
+* Publish AWS billing report to an Amazon S3 bucket	
 * Can update report upto 3 times a day
+* You can also load your cost and usage information into Amazon Athena, Amazon Redshift, AWS QuickSight, or a tool of your choice.
 * Uses AWS CUR API
 
 ### AWS Price List API
