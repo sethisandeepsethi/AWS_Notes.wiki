@@ -212,10 +212,14 @@ Consists of:
 * Single tenant solution
 
 # Logging &  Auditing
-## Amazon CloudWatch
-* Collects applications and system logs
-* Can set log expiration policy and KMS encryption
-* Unified CloudWatch agents needs to be installed in  
+## Amazon CloudWatch Logs
+* Collects applications and system logs from EC2 Instances, AWS CloudTrail, Route 53 and other sources
+* CloudWatch logs does not record AWS Management Console actions and API calls. This is done by CloudTrail.
+* Log data is encrypted while in transit and while it is at rest.
+* By default, logs are kept indefinitely and never expire. 
+* You can adjust the retention policy for each log group - indefinite or between 1 day and 10 years. This service is not entirely free
+* The CloudWatch Logs agent makes it easy to quickly send both rotated and non-rotated log data off of a host and into the log service  
+* **CloudWatch Alarms** can be used to create alarms that automatically stop, terminate, reboot, or recover your EC2 instances
 
 ## AWS CloudTrail
 * Logs API activity for auditing
