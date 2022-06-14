@@ -1,4 +1,4 @@
-# Cloud Computing
+# Cloud Computing Basics
 ## Six Advantages of Cloud Computing
 1. Trade fixed expense for variable expense 
 1. Benefit from massive economies of scale 
@@ -8,19 +8,18 @@
 1. Go global in minutes 
 
 
-# IAM
+## IAM
 * Identity & Access Management
 * Has Users and Groups
 * Policy is assigned to them
 * Policy contains permissions in the form of JSON
-
 * IAM Roles
 * IAM security Tools:
 > * **IAM Credentials Report** : List of users and theirs credentials status in an AWS account
 > * **IAM Access Advisor** : Shows permissions granted to an user and when those permissions were last accessed
 * Access Keys: Used to access AWS using CLI or SDK
 
-# EC2
+## EC2
 * Elastic Cloud Compute
 * Security Groups:
 > * act as a firewall 
@@ -29,8 +28,20 @@
 > * Connects to an EC2 instance within your browser
 > * Works out-of-box only with Amazon Linux 2
 
-## LightSail
+### LightSail
 * Amazon LightSail is great for users who do not have deep AWS technical expertise as it make it very easy to provision compute services
+
+## Global, Regional or a Zonal service
+* An AWS resource can be a Global, Regional or a Zonal service. 
+* A Global service means that it covers all of the AWS Regions across the globe
+* A regional service means that a resource is only applicable to one specific region at a time. 
+* A regional service may or may not have the ability to replicate the same resource to another region. 
+* A Zonal service can only exist in one Availability Zone.
+* Services that are considered as **global** services are **IAM**, **STS**, **Route 53**, **CloudFront ** and **WAF**. 
+* For Zonal services, the examples are EC2 Instance and EBS Volumes where they are tied to the Availability Zone where they were launched. 
+* Note that although EBS Volumes are considered as a zonal service, the EBS snapshots are considered as a regional since it is not tied to a specific Availability Zone. 
+* The rest of the services are regional in scope.
+
 
 # AWS Migration and Transfer Services
 ## AWS Migration Hub
