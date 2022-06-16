@@ -766,6 +766,7 @@ Serverless services include:
 > * http://s3.region.amazonaws.com/bucket
 * Since S3 follows URL pattern which is a universal namespace so bucket names must be unique globally
 * However buckets are created within a REGION
+* You can set your Amazon S3 bucket as the origin of your CloudFront web distribution
 * An object consists of:
 > * Key (name of objects)
 > * Version ID
