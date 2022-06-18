@@ -611,26 +611,26 @@ Serverless services include:
 1. * Health Checking: sends automated requests to applications to perform health checks
 
 * Major type of records supported by Route 53
-> * A 		-	Address records
-> * AAAA		-	IPv6 Address records
-> * CNAME	-	Canonical Name records
-> * Alias		-	Route 53 specific record
+> 1. A  	-	Address records
+> 1. AAAA	-	IPv6 Address records
+> 1. CNAME	-	Canonical Name records
+> 1. Alias	-	Route 53 specific record
 
 
 ## Routing Policies
-* Simple -  IP addresses associated with domain name
-* Failover - if primary is down, route to secondary
-* Geolocation - route based on geographic location of request 
-* Geoproximity - route to closet region within geo area
-* Latency - use lowest latency route to resources
-* Multivalue answer - returns several IP addresses
-* Weighted -  relative weights e.g. 80%/20%
+> 1. Simple -  IP addresses associated with domain name
+> 1. Failover - if primary is down, route to secondary
+> 1. Geolocation - route based on geographic location of request 
+> 1. Geoproximity - route to closet region within geo area
+> 1. Latency - use lowest latency route to resources
+> 1. Multivalue answer - returns several IP addresses
+> 1. Weighted -  relative weights e.g. 80%/20%
 
 
 # EC2 Auto scaling
 * Launches and terminate instances on demand
 * Creates collection of EC2 instances called Auto Scaling Groups
-* Responds to EC22 status check and CloudWatch metrics
+* Responds to EC2 status check and CloudWatch metrics
 * Can scale based on demand on on a schedule
 * Scaling polices determine how to respond to change in demand
 * A launch configuration is the template used by Amazon EC2 Auto Scaling to create new EC2 instances and includes parameters such as instance family, instance type, AMI, key pair and security groups
