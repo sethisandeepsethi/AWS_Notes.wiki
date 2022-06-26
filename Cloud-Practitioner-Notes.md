@@ -488,6 +488,11 @@ _Amazon Route 53_ also doesn't use a static Anycast IP address to minimize the l
 * Supports applications running on EC2, ECS, Lambda, Elastic Beanstalk
 * Need to integrate X-Ray SDK with your application and install the X-Ray agent
 
+## AWS Quick Starts 
+* These help you to quickly deploy popular technologies on AWS, based on AWS best practices for security and high availability. 
+* These accelerators reduce hundreds of manual procedures into just a few steps, so you can build your production environment quickly and start using it immediately.
+* Each Quick Start includes AWS CloudFormation templates that automate the deployment and a guide that discusses the architecture and provides step-by-step deployment instructions
+
 # Networking
 ## Virtual Private Cloud - VPC
 * A VPC is a logically isolated portion of AWS Cloud within a region
