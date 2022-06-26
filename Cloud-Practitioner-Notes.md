@@ -754,9 +754,8 @@ Serverless services include:
 * You can enable encryption of data at rest when you create an Amazon EFS file system. 
 * You can enable encryption of data in transit when you mount the file system.
 
-<br>
-NOTE:
-> * Root volumes are where the operating system is installed and can be either EBS volumes or instance store volumes.
+
+> * NOTE: Root volumes are where the operating system is installed and can be either EBS volumes or instance store volumes.
 > * EFS volumes cannot be used for the root storage volume but can be mounted to store data.
 
 ## Amazon Simple Storage Service (S3)
