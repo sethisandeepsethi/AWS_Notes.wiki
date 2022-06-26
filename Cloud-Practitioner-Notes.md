@@ -571,15 +571,16 @@ _Common terms:_
 * Virtual Private Network (VPN) connection between on-premises sites and AWS
 * Uses public internet
 
-## Direct Connect
-* Private connection from on-premise to AWS
-* Avoids the public internet
-* Consistent network
-
 ## AWS Outposts
 * Deploys AWS infra on-premises and connect AWS Services
 * Can extend a VPC into the on-premises environment
 * Supports services like EC2, EBS, S3, VPC, ECS/EKS, RDS, EMR
+
+## Direct Connect
+* Low latency Private connection between on-premise data centre and AWS
+* Avoids the public internet
+* Consistent network
+* Cannot be used to extend VPC like Outposts
 
 # Application Services
 Serverless services include:
