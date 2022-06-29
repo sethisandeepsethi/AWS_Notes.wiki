@@ -434,6 +434,7 @@ Consists of:
 * An interactive query service to analyze data in S3 using SQL
 * Serverless
 * You pay only for the queries that you run
+* Note: Although also run analytics using SQL but it cannot run directly on data stored in S3
 
 ## AWS Glue 
 * Fully managed extract, transform, and load (ETL) service 
