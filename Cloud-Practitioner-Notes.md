@@ -41,7 +41,8 @@
 * For Zonal services, the examples are EC2 Instance and EBS Volumes where they are tied to the Availability Zone where they were launched. 
 * Note that although EBS Volumes are considered as a zonal service, the EBS snapshots are considered as a regional since it is not tied to a specific Availability Zone. 
 * The rest of the services are regional in scope.
-
+* AWS charges you for data transferred between two different Regions. 
+* This is similar to the costs incurred from the data transfer between the AWS network and the public internet.
 
 # AWS Migration and Transfer Services
 ## AWS Migration Hub
