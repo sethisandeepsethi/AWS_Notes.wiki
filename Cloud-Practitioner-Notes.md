@@ -259,7 +259,7 @@ Consists of:
 * Enables compliance and preventive security
 * Can identify a variety of data types like Personally Identifiable Information (PII), Protected Health Info (PHI), regulatory documents, API Keys and secret keys
 
-TODO: https://aws.amazon.com/serverless/
+TODO: https://aws.amazon.com/products/security/?nc=sn&loc=2
 
 # Firewalls & DDoS Protection
 ## AWS Web Application Firewall (WAF)
@@ -612,6 +612,7 @@ Serverless services include:
 | Amazon MQ | Message broker service for Apache MQ and RabbitMQ | Need a MQ that support industry standards or migrate queues to AWS |
 | EventBridge |a server-less event bus that makes it easier to build event-driven applications at scale using events generated from your applications, integrated Software-as-a-Service (SaaS) applications, and AWS services.|
 
+TODO: https://aws.amazon.com/serverless/
 
 # Amazon Route 53
 * Its AWS Domain Name Service
