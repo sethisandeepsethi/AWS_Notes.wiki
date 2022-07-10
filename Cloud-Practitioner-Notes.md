@@ -556,6 +556,8 @@ _Common terms:_
 * Elastic IPs are retained when an instance is stopped
 * Elastic IPs can be moved between instances
 * Elastic IPs are chargeable when not in use
+* While your instance is running, you are not charged for one Elastic IP address associated with the instance, but you are charged for any additional Elastic IP addresses associated with the instance.
+* EIPs are assigned within your specific region and cannot be used in a different region
 
 ## NAT Instances & Gateways
 * NAT - Network Address Translation
