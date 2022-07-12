@@ -476,9 +476,9 @@ _Amazon Route 53_ also doesn't use a static Anycast IP address to minimize the l
 * Can be used to deploy almost any AWS service	
 * Creates a Stack based on template
 * Can easily rollback or delete the entire stack
-* > There is no off-the-shelf solution or service that the company can use to move its IT resources from an AWS Region to another.
-* > CloudFormation cannot help with moving data and applications into another Region.
-* > tTherefore, The company should just start creating new resources in the destination AWS Region and then migrate the relevant data and applications into this new AWS Region
+> * There is no off-the-shelf solution or service that the company can use to move its IT resources from an AWS Region to another.
+> * CloudFormation cannot help with moving data and applications into another Region.
+> * Therefore, The company should just start creating new resources in the destination AWS Region and then migrate the relevant data and applications into this new AWS Region
 
 ## Elastic Beanstalk
 * Platform as a Service - PaaS solution for web application
