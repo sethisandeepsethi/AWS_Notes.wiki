@@ -576,10 +576,18 @@ _Common terms:_
 * Only NAT Instances can be used as bastion server.
 
 ## VPC Peering
-* VPC Peering enables routing using private IP addresses among VPCs
+* VPC Peering enables routing using private IP addresses among VPCs privately
 * VPCs can be in different accounts and Regions
 * Each VPC’s CIDR block must not overlap
 * VPC Peering connections are NOT transitive - full mesh required
+* With growing VPCs, this gets difficult to manage.
+
+## AWS Transit Gateway
+* AWS Transit Gateway connects VPCs and on-premises networks through a central hub. 
+* This simplifies your network and puts an end to complex peering relationships. It acts as a cloud router – each new connection is only made once. 
+* As you expand globally, inter-Region peering connects AWS Transit Gateways using the AWS global network. 
+* Your data is automatically encrypted and never travels over the public internet.
+
 
 ## AWS Managed VPN
 * Virtual Private Network (VPN) connection between on-premises sites and AWS
