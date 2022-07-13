@@ -362,7 +362,7 @@ TODO: https://aws.amazon.com/products/security/?nc=sn&loc=2
 * Amazon RDS does not enable encryption by default. Encryption is an option, but the user must select it.
 
 ### Read Replicas
-* Are for read scalability
+* Are for read scalability (horizontal scalability)
 * Up to 5 read replicas per DB
 * Within AZ, Cross AZ, Cross Region
 * Used only for SELECT statements
