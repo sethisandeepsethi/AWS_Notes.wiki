@@ -769,7 +769,8 @@ TODO: https://aws.amazon.com/serverless/
 * Uses NFS (Network File System) protocol
 * Can simultaneously connect with thousand of instances
 * Only available for Linux instances
-* You can connect many instances to EFS from multiple AZ within a VPC
+* It is a regional service
+* EC2 instances can access files on an EFS file system across many Availability Zones, Regions and VPCs
 * You can also connect from another VPC using peering 
 * You can also connect EFS to on - premise data center using VPN or direct connect
 * Expansive ( 3 x gp2 ) , pay per use
