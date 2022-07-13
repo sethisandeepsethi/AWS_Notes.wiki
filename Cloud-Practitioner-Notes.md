@@ -630,6 +630,7 @@ Serverless services include:
 | Simple Workflow Service | Need to support external processes or specialized execution logic | Human-enabled workflows, AWS recommends Step Functions over SWS |
 | Amazon MQ | Message broker service for Apache MQ and RabbitMQ | Need a MQ that support industry standards or migrate queues to AWS |
 | EventBridge |a server-less event bus that makes it easier to build event-driven applications at scale using events generated from your applications, integrated Software-as-a-Service (SaaS) applications, and AWS services.|
+| API Gateway | a fully managed service that makes it easy for developers to create, publish, maintain, monitor, and secure APIs at any scale | Using API Gateway, you can create RESTful APIs and WebSocket APIs.  API Gateway supports containerized and serverless workloads, as well as web applications.|
 
 TODO: https://aws.amazon.com/serverless/
 
