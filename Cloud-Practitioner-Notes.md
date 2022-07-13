@@ -378,6 +378,7 @@ TODO: https://aws.amazon.com/products/security/?nc=sn&loc=2
 |---------|----------------------|--------------------|-----------------|
 | Purpose | - High Availability | Purpose - Disaster recovery & local performance | Purpose Scalability |
 | Replication | Aurora - Asynchronous <br> Non Aurora - Synchronous| Asynchronous | Asynchronous |
+| Deployment | At least 2 AZ in a region | Each region can have Multi-AZ deployment | Within AZ, Cross AZ, Cross Region |
 
 ## Amazon Aurora
 * AWS proprietary database in RDS family
