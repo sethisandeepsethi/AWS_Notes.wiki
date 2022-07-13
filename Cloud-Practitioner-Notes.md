@@ -609,6 +609,7 @@ _Common terms:_
 * Avoids the public internet
 * Consistent network
 * Cannot be used to extend VPC like Outposts
+* This private connection takes at least one month for completion.
 
 # Application Services
 Serverless services include:
