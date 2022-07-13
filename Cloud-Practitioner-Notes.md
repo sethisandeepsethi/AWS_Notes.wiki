@@ -374,10 +374,10 @@ TODO: https://aws.amazon.com/products/security/?nc=sn&loc=2
 * No manual intervention required in case infra failure in one AZ since the DB instance Endpoint remains same so application can resume DB operations
 
 ### Differences between Multi-AZ, Multi-Region and Read Replica deployments for RDS
-| Multi-AZ Deployments | Multi-Region Deployments | Read Replica |
-|----------------------|--------------------|-----------------|
-| Purpose - High Availability | Purpose - Disaster recovery & local performance | Purpose Scalability |
-| dsdd | dsd | dsds |
+| Feature | Multi-AZ Deployments | Multi-Region Deployments | Read Replica |
+|---------|----------------------|--------------------|-----------------|
+| Purpose | - High Availability | Purpose - Disaster recovery & local performance | Purpose Scalability |
+| Replication | Aurora - Asynchronous <br> Non Aurora - Synchronous| Asynchronous | Asynchronous |
 
 ## Amazon Aurora
 * AWS proprietary database in RDS family
