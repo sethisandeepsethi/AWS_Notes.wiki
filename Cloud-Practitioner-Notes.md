@@ -787,9 +787,10 @@ TODO: https://aws.amazon.com/serverless/
 * _Please refer to next section_
 
 ## AWS Storage Gateway
-* a hybrid cloud storage service
-* connects your existing on-premises environments with the AWS Cloud
-* gives you on-premises access to virtually unlimited cloud storage
+* A hybrid cloud storage service
+* Connects your existing on-premises environments with the AWS Cloud
+* Gives you on-premises access to virtually unlimited cloud storage
+* All data transferred between the gateway and AWS storage is encrypted using SSL (for all three types of gateways - File, Volume and Tape Gateways).
 
 # Amazon Simple Storage Service (S3)
 * Object based storage
