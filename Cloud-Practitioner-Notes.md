@@ -581,6 +581,17 @@ _Common terms:_
 * You can associate your NAT instance and the resources behind your NAT instance to control inbound and outbound traffic.
 * Only NAT Instances can be used as bastion server.
 
+## VPC EndPoints
+* A VPC endpoint enables you to privately connect your VPC to supported AWS services
+* Powered by AWS PrivateLink without requiring an internet gateway, NAT device, VPN connection, or AWS Direct Connect connection. 
+* Instances in your VPC do not require public IP addresses to communicate with resources in the service. 
+* Traffic between your VPC and the other service does not leave the Amazon network.
+
+> * There are two types of VPC endpoints: interface endpoints and gateway endpoints.
+> * An interface endpoint is an elastic network interface with a private IP address from the IP address range of your subnet that serves as an entry point for traffic destined to a supported service. Interface endpoints are powered by AWS PrivateLink, a technology that enables you to privately access services by using private IP addresses.
+> * A gateway endpoint is a gateway that you specify as a target for a route in your route table for traffic destined to a supported AWS service. The following AWS services are supported: 1. Amazon S3  2. DynamoDB
+> * Just remember that only S3 and DynamoDB support VPC Endpoint Gateway. All other services that support VPC Endpoints use a VPC Endpoint Interface.
+
 ## VPC Peering
 * VPC Peering enables routing using private IP addresses among VPCs privately
 * VPCs can be in different accounts and Regions
