@@ -248,6 +248,7 @@ Consists of:
 
 ## Amazon Inspector
 * Monitors network accessibility of your EC2 instances and the security state of your applications that run on those instances.
+* Amazon Inspector is an automated vulnerability management service that continually scans AWS workloads for software vulnerabilities and unintended network exposure.
 
 ## AWS GuardDuty
 * Threat detection service
